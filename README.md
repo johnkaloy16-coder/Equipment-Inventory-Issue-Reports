@@ -1,14 +1,14 @@
 # Equipment Inventory & Issues Reports
 
 ## **GUI**
-*Olarte
-*Carreon
+* Olarte
+* Carreon
 ## **Unstructure Database**
 *
 *
 ## **Structure Database**
-*Solomon
+* Solomon
 *
 ## **Documents**
-*Sengco
-*Asilo
+* Sengco
+* Asilo
