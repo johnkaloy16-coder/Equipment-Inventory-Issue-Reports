@@ -28,28 +28,31 @@
         /// </summary>
         private void InitializeComponent()
         {
-            dataGridView1 = new DataGridView();
+            dgvEquipments = new DataGridView();
             EquipmentID = new DataGridViewTextBoxColumn();
             EquipmentName = new DataGridViewTextBoxColumn();
             Category = new DataGridViewTextBoxColumn();
+            Location = new DataGridViewTextBoxColumn();
             Quantity = new DataGridViewTextBoxColumn();
             Condition = new DataGridViewTextBoxColumn();
             DateAcquired = new DataGridViewTextBoxColumn();
             Status = new DataGridViewTextBoxColumn();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            btnUPDATE = new Button();
+            btnClose = new Button();
+            ((System.ComponentModel.ISupportInitialize)dgvEquipments).BeginInit();
             SuspendLayout();
             // 
-            // dataGridView1
+            // dgvEquipments
             // 
-            dataGridView1.AllowUserToOrderColumns = true;
-            dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { EquipmentID, EquipmentName, Category, Quantity, Condition, DateAcquired, Status });
-            dataGridView1.Location = new Point(441, 83);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(927, 655);
-            dataGridView1.TabIndex = 0;
+            dgvEquipments.AllowUserToOrderColumns = true;
+            dgvEquipments.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvEquipments.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvEquipments.Columns.AddRange(new DataGridViewColumn[] { EquipmentID, EquipmentName, Category, Location, Quantity, Condition, DateAcquired, Status });
+            dgvEquipments.Location = new Point(-1, 0);
+            dgvEquipments.Name = "dgvEquipments";
+            dgvEquipments.RowHeadersWidth = 51;
+            dgvEquipments.Size = new Size(1051, 561);
+            dgvEquipments.TabIndex = 0;
             // 
             // EquipmentID
             // 
@@ -71,6 +74,13 @@
             Category.MinimumWidth = 6;
             Category.Name = "Category";
             Category.Width = 125;
+            // 
+            // Location
+            // 
+            Location.HeaderText = "Location";
+            Location.MinimumWidth = 6;
+            Location.Name = "Location";
+            Location.Width = 125;
             // 
             // Quantity
             // 
@@ -100,26 +110,59 @@
             Status.Name = "Status";
             Status.Width = 125;
             // 
+            // btnUPDATE
+            // 
+            btnUPDATE.BackColor = Color.LimeGreen;
+            btnUPDATE.FlatStyle = FlatStyle.Popup;
+            btnUPDATE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnUPDATE.Location = new Point(1070, 59);
+            btnUPDATE.Name = "btnUPDATE";
+            btnUPDATE.Size = new Size(119, 39);
+            btnUPDATE.TabIndex = 1;
+            btnUPDATE.Text = "UPDATE";
+            btnUPDATE.UseVisualStyleBackColor = false;
+            btnUPDATE.Click += btnUPDATE_Click;
+            // 
+            // btnClose
+            // 
+            btnClose.BackColor = Color.DarkCyan;
+            btnClose.FlatStyle = FlatStyle.Popup;
+            btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnClose.Location = new Point(1070, 119);
+            btnClose.Name = "btnClose";
+            btnClose.Size = new Size(119, 39);
+            btnClose.TabIndex = 2;
+            btnClose.Text = "CLOSE";
+            btnClose.UseVisualStyleBackColor = false;
+            btnClose.Click += btnClose_Click;
+            // 
             // ViewEquipments
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
+            AutoScaleMode = AutoScaleMode.None;
+            AutoScroll = true;
             BackColor = Color.MidnightBlue;
-            ClientSize = new Size(1846, 742);
-            Controls.Add(dataGridView1);
+            ClientSize = new Size(1203, 562);
+            Controls.Add(btnClose);
+            Controls.Add(btnUPDATE);
+            Controls.Add(dgvEquipments);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "ViewEquipments";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "School Equipments";
-            WindowState = FormWindowState.Maximized;
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvEquipments).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
-        private DataGridView dataGridView1;
+        private DataGridView dgvEquipments;
+        private Button btnUPDATE;
+        private Button btnClose;
         private DataGridViewTextBoxColumn EquipmentID;
         private DataGridViewTextBoxColumn EquipmentName;
         private DataGridViewTextBoxColumn Category;
+        private DataGridViewTextBoxColumn Location;
         private DataGridViewTextBoxColumn Quantity;
         private DataGridViewTextBoxColumn Condition;
         private DataGridViewTextBoxColumn DateAcquired;
