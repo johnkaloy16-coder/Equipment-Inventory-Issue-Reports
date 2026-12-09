@@ -49,5 +49,15 @@ namespace Inventory_System_STI
         {
 
         }
+
+        private void btnUPDATE_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

@@ -54,6 +54,7 @@
             dgvEquipments.Name = "dgvEquipments";
             dgvEquipments.RowHeadersWidth = 51;
             dgvEquipments.Size = new Size(1049, 349);
+            dgvEquipments.Size = new Size(1051, 561);
             dgvEquipments.TabIndex = 0;
             // 
             // EquipmentID
@@ -118,6 +119,9 @@
             btnUPDATE.FlatStyle = FlatStyle.Popup;
             btnUPDATE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnUPDATE.ForeColor = SystemColors.ButtonHighlight;
+            btnUPDATE.BackColor = Color.LimeGreen;
+            btnUPDATE.FlatStyle = FlatStyle.Popup;
+            btnUPDATE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnUPDATE.Location = new Point(1070, 59);
             btnUPDATE.Name = "btnUPDATE";
             btnUPDATE.Size = new Size(119, 39);
@@ -133,6 +137,10 @@
             btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnClose.ForeColor = SystemColors.ButtonFace;
             btnClose.Location = new Point(1070, 191);
+            btnClose.BackColor = Color.DarkCyan;
+            btnClose.FlatStyle = FlatStyle.Popup;
+            btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnClose.Location = new Point(1070, 119);
             btnClose.Name = "btnClose";
             btnClose.Size = new Size(119, 39);
             btnClose.TabIndex = 2;
@@ -161,6 +169,8 @@
             BackColor = Color.FromArgb(32, 41, 56);
             ClientSize = new Size(1203, 562);
             Controls.Add(btnDelete);
+            BackColor = Color.MidnightBlue;
+            ClientSize = new Size(1203, 562);
             Controls.Add(btnClose);
             Controls.Add(btnUPDATE);
             Controls.Add(dgvEquipments);

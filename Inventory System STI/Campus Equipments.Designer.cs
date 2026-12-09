@@ -51,6 +51,11 @@
             panel8 = new Panel();
             btnAE = new Button();
             label8 = new Label();
+            btnRI = new Button();
+            btnVE = new Button();
+            btnAE = new Button();
+            pictureBox7 = new PictureBox();
+            pictureBox6 = new PictureBox();
             pictureBox5 = new PictureBox();
             roundedPanel1 = new RoundedPanel();
             pictureBox6 = new PictureBox();
@@ -278,6 +283,16 @@
             panel5.Controls.Add(roundedPanel2);
             panel5.Controls.Add(panel8);
             panel5.Controls.Add(roundedPanel1);
+            panel5.BackColor = Color.Thistle;
+            panel5.Controls.Add(label10);
+            panel5.Controls.Add(label9);
+            panel5.Controls.Add(label8);
+            panel5.Controls.Add(btnRI);
+            panel5.Controls.Add(btnVE);
+            panel5.Controls.Add(btnAE);
+            panel5.Controls.Add(pictureBox7);
+            panel5.Controls.Add(pictureBox6);
+            panel5.Controls.Add(pictureBox5);
             panel5.Controls.Add(label1);
             panel5.Controls.Add(panel6);
             panel5.Location = new Point(57, 258);
@@ -346,6 +361,47 @@
             label8.Text = "Register new Items";
             // 
             // pictureBox5
+            // btnRI
+            // 
+            btnRI.BackColor = Color.Aqua;
+            btnRI.FlatStyle = FlatStyle.Popup;
+            btnRI.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnRI.ForeColor = Color.DarkBlue;
+            btnRI.Location = new Point(575, 219);
+            btnRI.Name = "btnRI";
+            btnRI.Size = new Size(131, 38);
+            btnRI.TabIndex = 7;
+            btnRI.Text = "Report Issue";
+            btnRI.UseVisualStyleBackColor = false;
+            btnRI.Click += btnRI_Click;
+            // 
+            // btnVE
+            // 
+            btnVE.BackColor = Color.Aqua;
+            btnVE.FlatStyle = FlatStyle.Popup;
+            btnVE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnVE.ForeColor = Color.DarkBlue;
+            btnVE.Location = new Point(334, 219);
+            btnVE.Name = "btnVE";
+            btnVE.Size = new Size(131, 38);
+            btnVE.TabIndex = 6;
+            btnVE.Text = "View Equipment";
+            btnVE.UseVisualStyleBackColor = false;
+            btnVE.Click += btnVE_Click;
+            // 
+            // btnAE
+            // 
+            btnAE.BackColor = Color.Aqua;
+            btnAE.FlatStyle = FlatStyle.Popup;
+            btnAE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnAE.ForeColor = Color.Navy;
+            btnAE.Location = new Point(99, 219);
+            btnAE.Name = "btnAE";
+            btnAE.Size = new Size(131, 38);
+            btnAE.TabIndex = 5;
+            btnAE.Text = "Add Equipment";
+            btnAE.UseVisualStyleBackColor = false;
+            btnAE.Click += btnAE_Click;
             // 
             pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
             pictureBox5.Location = new Point(21, 16);
