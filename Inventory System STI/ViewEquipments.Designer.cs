@@ -39,6 +39,7 @@
             Status = new DataGridViewTextBoxColumn();
             btnUPDATE = new Button();
             btnClose = new Button();
+            btnDelete = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvEquipments).BeginInit();
             SuspendLayout();
             // 
@@ -46,11 +47,13 @@
             // 
             dgvEquipments.AllowUserToOrderColumns = true;
             dgvEquipments.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvEquipments.BackgroundColor = Color.FromArgb(255, 201, 40);
             dgvEquipments.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvEquipments.Columns.AddRange(new DataGridViewColumn[] { EquipmentID, EquipmentName, Category, Location, Quantity, Condition, DateAcquired, Status });
             dgvEquipments.Location = new Point(-1, 0);
             dgvEquipments.Name = "dgvEquipments";
             dgvEquipments.RowHeadersWidth = 51;
+            dgvEquipments.Size = new Size(1049, 349);
             dgvEquipments.Size = new Size(1051, 561);
             dgvEquipments.TabIndex = 0;
             // 
@@ -112,6 +115,10 @@
             // 
             // btnUPDATE
             // 
+            btnUPDATE.BackColor = Color.Goldenrod;
+            btnUPDATE.FlatStyle = FlatStyle.Popup;
+            btnUPDATE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnUPDATE.ForeColor = SystemColors.ButtonHighlight;
             btnUPDATE.BackColor = Color.LimeGreen;
             btnUPDATE.FlatStyle = FlatStyle.Popup;
             btnUPDATE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
@@ -125,6 +132,11 @@
             // 
             // btnClose
             // 
+            btnClose.BackColor = Color.FromArgb(64, 64, 64);
+            btnClose.FlatStyle = FlatStyle.Popup;
+            btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnClose.ForeColor = SystemColors.ButtonFace;
+            btnClose.Location = new Point(1070, 191);
             btnClose.BackColor = Color.DarkCyan;
             btnClose.FlatStyle = FlatStyle.Popup;
             btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
@@ -136,10 +148,27 @@
             btnClose.UseVisualStyleBackColor = false;
             btnClose.Click += btnClose_Click;
             // 
+            // btnDelete
+            // 
+            btnDelete.BackColor = Color.DarkRed;
+            btnDelete.FlatStyle = FlatStyle.Popup;
+            btnDelete.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDelete.ForeColor = SystemColors.ButtonHighlight;
+            btnDelete.Location = new Point(1070, 126);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new Size(119, 39);
+            btnDelete.TabIndex = 3;
+            btnDelete.Text = "Delete";
+            btnDelete.UseVisualStyleBackColor = false;
+            btnDelete.Click += btnDelete_Click;
+            // 
             // ViewEquipments
             // 
             AutoScaleMode = AutoScaleMode.None;
             AutoScroll = true;
+            BackColor = Color.FromArgb(32, 41, 56);
+            ClientSize = new Size(1203, 562);
+            Controls.Add(btnDelete);
             BackColor = Color.MidnightBlue;
             ClientSize = new Size(1203, 562);
             Controls.Add(btnClose);
@@ -167,5 +196,6 @@
         private DataGridViewTextBoxColumn Condition;
         private DataGridViewTextBoxColumn DateAcquired;
         private DataGridViewTextBoxColumn Status;
+        private Button btnDelete;
     }
 }
