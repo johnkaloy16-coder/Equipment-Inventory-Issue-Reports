@@ -63,6 +63,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.White;
             label1.Location = new Point(22, 97);
             label1.Name = "label1";
             label1.Size = new Size(137, 28);
@@ -73,6 +74,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.White;
             label2.Location = new Point(281, 97);
             label2.Name = "label2";
             label2.Size = new Size(171, 28);
@@ -83,6 +85,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.White;
             label3.Location = new Point(538, 96);
             label3.Name = "label3";
             label3.Size = new Size(94, 28);
@@ -93,6 +96,7 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.White;
             label4.Location = new Point(774, 96);
             label4.Name = "label4";
             label4.Size = new Size(90, 28);
@@ -103,6 +107,7 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.White;
             label5.Location = new Point(22, 188);
             label5.Name = "label5";
             label5.Size = new Size(101, 28);
@@ -113,6 +118,7 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.White;
             label6.Location = new Point(538, 188);
             label6.Name = "label6";
             label6.Size = new Size(140, 28);
@@ -123,6 +129,7 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.White;
             label7.Location = new Point(281, 188);
             label7.Name = "label7";
             label7.Size = new Size(67, 28);
@@ -131,7 +138,7 @@
             // 
             // panel1
             // 
-            panel1.BackColor = Color.DodgerBlue;
+            panel1.BackColor = Color.MediumSlateBlue;
             panel1.Controls.Add(label8);
             panel1.Controls.Add(dataACQUIRED);
             panel1.Controls.Add(cbSATUS);
@@ -149,13 +156,14 @@
             panel1.Controls.Add(label6);
             panel1.Location = new Point(20, 28);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1053, 301);
+            panel1.Size = new Size(945, 301);
             panel1.TabIndex = 8;
             // 
             // label8
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Impact", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.White;
             label8.Location = new Point(22, 33);
             label8.Name = "label8";
             label8.Size = new Size(246, 35);
@@ -216,10 +224,10 @@
             // 
             // btnAdd
             // 
-            btnAdd.BackColor = Color.RoyalBlue;
+            btnAdd.BackColor = Color.DodgerBlue;
             btnAdd.FlatStyle = FlatStyle.Popup;
             btnAdd.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAdd.Location = new Point(313, 366);
+            btnAdd.Location = new Point(592, 350);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(172, 36);
             btnAdd.TabIndex = 9;
@@ -232,7 +240,7 @@
             btnCANCEL.BackColor = Color.IndianRed;
             btnCANCEL.FlatStyle = FlatStyle.Popup;
             btnCANCEL.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnCANCEL.Location = new Point(530, 366);
+            btnCANCEL.Location = new Point(787, 350);
             btnCANCEL.Name = "btnCANCEL";
             btnCANCEL.Size = new Size(178, 36);
             btnCANCEL.TabIndex = 10;
@@ -244,8 +252,8 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.MidnightBlue;
-            ClientSize = new Size(1096, 428);
+            BackColor = Color.DarkSlateBlue;
+            ClientSize = new Size(994, 408);
             Controls.Add(btnCANCEL);
             Controls.Add(btnAdd);
             Controls.Add(panel1);

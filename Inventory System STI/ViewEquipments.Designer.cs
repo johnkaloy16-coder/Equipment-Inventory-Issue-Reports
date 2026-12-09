@@ -39,6 +39,7 @@
             Status = new DataGridViewTextBoxColumn();
             btnUPDATE = new Button();
             btnClose = new Button();
+            btnDELETE = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvEquipments).BeginInit();
             SuspendLayout();
             // 
@@ -46,8 +47,11 @@
             // 
             dgvEquipments.AllowUserToOrderColumns = true;
             dgvEquipments.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvEquipments.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvEquipments.BackgroundColor = Color.MediumSlateBlue;
             dgvEquipments.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvEquipments.Columns.AddRange(new DataGridViewColumn[] { EquipmentID, EquipmentName, Category, Location, Quantity, Condition, DateAcquired, Status });
+            dgvEquipments.GridColor = SystemColors.InactiveCaptionText;
             dgvEquipments.Location = new Point(-1, 0);
             dgvEquipments.Name = "dgvEquipments";
             dgvEquipments.RowHeadersWidth = 51;
@@ -59,56 +63,48 @@
             EquipmentID.HeaderText = "Equipment ID";
             EquipmentID.MinimumWidth = 10;
             EquipmentID.Name = "EquipmentID";
-            EquipmentID.Width = 125;
             // 
             // EquipmentName
             // 
             EquipmentName.HeaderText = "EquipmentName";
             EquipmentName.MinimumWidth = 6;
             EquipmentName.Name = "EquipmentName";
-            EquipmentName.Width = 125;
             // 
             // Category
             // 
             Category.HeaderText = "Category";
             Category.MinimumWidth = 6;
             Category.Name = "Category";
-            Category.Width = 125;
             // 
             // Location
             // 
             Location.HeaderText = "Location";
             Location.MinimumWidth = 6;
             Location.Name = "Location";
-            Location.Width = 125;
             // 
             // Quantity
             // 
             Quantity.HeaderText = "Quantity";
             Quantity.MinimumWidth = 6;
             Quantity.Name = "Quantity";
-            Quantity.Width = 125;
             // 
             // Condition
             // 
             Condition.HeaderText = "Condition";
             Condition.MinimumWidth = 6;
             Condition.Name = "Condition";
-            Condition.Width = 125;
             // 
             // DateAcquired
             // 
             DateAcquired.HeaderText = "Data Acquired";
             DateAcquired.MinimumWidth = 6;
             DateAcquired.Name = "DateAcquired";
-            DateAcquired.Width = 125;
             // 
             // Status
             // 
             Status.HeaderText = "Status";
             Status.MinimumWidth = 6;
             Status.Name = "Status";
-            Status.Width = 125;
             // 
             // btnUPDATE
             // 
@@ -128,7 +124,7 @@
             btnClose.BackColor = Color.DarkCyan;
             btnClose.FlatStyle = FlatStyle.Popup;
             btnClose.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnClose.Location = new Point(1070, 119);
+            btnClose.Location = new Point(1070, 173);
             btnClose.Name = "btnClose";
             btnClose.Size = new Size(119, 39);
             btnClose.TabIndex = 2;
@@ -136,12 +132,26 @@
             btnClose.UseVisualStyleBackColor = false;
             btnClose.Click += btnClose_Click;
             // 
+            // btnDELETE
+            // 
+            btnDELETE.BackColor = Color.IndianRed;
+            btnDELETE.FlatStyle = FlatStyle.Popup;
+            btnDELETE.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDELETE.Location = new Point(1070, 116);
+            btnDELETE.Name = "btnDELETE";
+            btnDELETE.Size = new Size(119, 39);
+            btnDELETE.TabIndex = 3;
+            btnDELETE.Text = "DELETE";
+            btnDELETE.UseVisualStyleBackColor = false;
+            btnDELETE.Click += btnDELETE_Click;
+            // 
             // ViewEquipments
             // 
             AutoScaleMode = AutoScaleMode.None;
             AutoScroll = true;
-            BackColor = Color.MidnightBlue;
+            BackColor = Color.DarkSlateBlue;
             ClientSize = new Size(1203, 562);
+            Controls.Add(btnDELETE);
             Controls.Add(btnClose);
             Controls.Add(btnUPDATE);
             Controls.Add(dgvEquipments);
@@ -167,5 +177,6 @@
         private DataGridViewTextBoxColumn Condition;
         private DataGridViewTextBoxColumn DateAcquired;
         private DataGridViewTextBoxColumn Status;
+        private Button btnDELETE;
     }
 }
