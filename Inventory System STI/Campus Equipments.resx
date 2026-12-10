@@ -348,11 +348,11 @@
   </data>
   <data name="btnLOGOUT.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAADFSURBVEhL3ZUxDgFBGEbHCVzAFVzJNZQOgIZERyJRiFO4gAtoqHXoKNb7NiRCdufff3cKXvKy
-        meZ/yUxmJ/wVLezhGrcf9rE2A8wKXGFtdnjHbr5KwPFpMjyBIc5Q5xfFE5igzmiO0YgnoKFLVETf0ogn
-        IMwRb0CYIkWBDR6MXlGRPX7RROCMlQMWam1RDNNw4QmYhwtP4HXRFlg6XHgCI5xidLjwBCqh3/UNO/kq
-        AWPUfl4wyYvWRh3WCRV6t5EX7RcJ4QHfjmCplhW1UwAAAABJRU5ErkJggg==
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAMVJREFUSEvd
+        lTEOAUEYRscJXMAVXMk1lA6AhkRHIlGIU7iAC2iodego1vs2JEJ2599/dwpe8rKZ5n/JTGYn/BUt7OEa
+        tx/2sTYDzApcYW12eMduvkrA8WkyPIEhzlDnF8UTmKDOaI7RiCegoUtURN/SiCcgzBFvQJgiRYENHoxe
+        UZE9ftFE4IyVAxZqbVEM03DhCZiHC0/gddEWWDpceAIjnGJ0uPAEKqHf9Q07+SoBY9R+XjDJi9ZGHdYJ
+        FXq3kRftFwnhAd+OYKmWFbVTAAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="pictureBox8.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">

@@ -238,9 +238,16 @@ namespace Inventory_System_STI
         {
             this.Close();
         }
-    }
 
-    
+        private void btnAE_Click_1(object sender, EventArgs e)
+        {
+            AddEquipment AE = new AddEquipment();
+            AE.Show();
+        }
+    }
+}
+
+
 
 
 

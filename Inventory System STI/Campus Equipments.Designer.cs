@@ -81,11 +81,11 @@
             label12 = new Label();
             label11 = new Label();
             panel8 = new Panel();
+            btnLOGOUT = new Button();
             panel9 = new Panel();
             lblIE = new Label();
             label13 = new Label();
             pictureBox8 = new PictureBox();
-            btnLOGOUT = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -354,7 +354,6 @@
             btnRI.TabIndex = 7;
             btnRI.Text = "Report Issue";
             btnRI.UseVisualStyleBackColor = false;
-            btnRI.Click += btnRI_Click;
             // 
             // label10
             // 
@@ -491,7 +490,6 @@
             btnVE.TabIndex = 6;
             btnVE.Text = "View Equipment";
             btnVE.UseVisualStyleBackColor = false;
-            btnVE.Click += btnVE_Click;
             // 
             // label9
             // 
@@ -537,7 +535,7 @@
             btnAE.TabIndex = 5;
             btnAE.Text = "+Add Equipment";
             btnAE.UseVisualStyleBackColor = false;
-            btnAE.Click += btnAE_Click;
+            btnAE.Click += btnAE_Click_1;
             // 
             // label8
             // 
@@ -720,6 +718,21 @@
             panel8.Size = new Size(1556, 97);
             panel8.TabIndex = 12;
             // 
+            // btnLOGOUT
+            // 
+            btnLOGOUT.BackColor = Color.Salmon;
+            btnLOGOUT.FlatStyle = FlatStyle.Popup;
+            btnLOGOUT.Font = new Font("Segoe UI Semibold", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLOGOUT.Image = (Image)resources.GetObject("btnLOGOUT.Image");
+            btnLOGOUT.Location = new Point(1415, 22);
+            btnLOGOUT.Name = "btnLOGOUT";
+            btnLOGOUT.Size = new Size(107, 41);
+            btnLOGOUT.TabIndex = 3;
+            btnLOGOUT.Text = "Logout";
+            btnLOGOUT.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnLOGOUT.UseVisualStyleBackColor = false;
+            btnLOGOUT.Click += btnLOGOUT_Click;
+            // 
             // panel9
             // 
             panel9.BackColor = Color.DarkSlateBlue;
@@ -762,21 +775,6 @@
             pictureBox8.Size = new Size(36, 29);
             pictureBox8.TabIndex = 0;
             pictureBox8.TabStop = false;
-            // 
-            // btnLOGOUT
-            // 
-            btnLOGOUT.BackColor = Color.Salmon;
-            btnLOGOUT.FlatStyle = FlatStyle.Popup;
-            btnLOGOUT.Font = new Font("Segoe UI Semibold", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLOGOUT.Image = (Image)resources.GetObject("btnLOGOUT.Image");
-            btnLOGOUT.Location = new Point(1415, 22);
-            btnLOGOUT.Name = "btnLOGOUT";
-            btnLOGOUT.Size = new Size(107, 41);
-            btnLOGOUT.TabIndex = 3;
-            btnLOGOUT.Text = "Logout";
-            btnLOGOUT.TextImageRelation = TextImageRelation.ImageBeforeText;
-            btnLOGOUT.UseVisualStyleBackColor = false;
-            btnLOGOUT.Click += btnLOGOUT_Click;
             // 
             // Form1
             // 
