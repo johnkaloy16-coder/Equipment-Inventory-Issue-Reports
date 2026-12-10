@@ -354,6 +354,7 @@
             btnRI.TabIndex = 7;
             btnRI.Text = "Report Issue";
             btnRI.UseVisualStyleBackColor = false;
+            btnRI.Click += btnRI_Click;
             // 
             // label10
             // 
@@ -490,6 +491,7 @@
             btnVE.TabIndex = 6;
             btnVE.Text = "View Equipment";
             btnVE.UseVisualStyleBackColor = false;
+            btnVE.Click += btnVE_Click;
             // 
             // label9
             // 
