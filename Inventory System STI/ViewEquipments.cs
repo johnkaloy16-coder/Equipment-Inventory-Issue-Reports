@@ -16,7 +16,7 @@ namespace Inventory_System_STI
             InitializeComponent();
             RoundButton(btnUPDATE);
             RoundButton(btnClose);
-            RoundButton(btnDelete);
+            RoundButton(btnDELETE);
         }
         private void RoundButton(Button btn)
         {
@@ -48,16 +48,6 @@ namespace Inventory_System_STI
         private void btnDelete_Click(object sender, EventArgs e)
         {
 
-        }
-
-        private void btnUPDATE_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnClose_Click(object sender, EventArgs e)
-        {
-            this.Close();
         }
 
         private void btnDELETE_Click(object sender, EventArgs e)
