@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            label2 = new Label();
+            label3 = new Label();
             panel1 = new Panel();
             lblTE = new Label();
             label4 = new Label();
@@ -46,33 +48,44 @@
             lblDam = new Label();
             label6 = new Label();
             panel5 = new Panel();
-            label14 = new Label();
-            roundedPanel2 = new RoundedPanel();
-            panel8 = new Panel();
+            panel14 = new Panel();
+            pictureBox7 = new PictureBox();
+            btnRI = new Button();
+            label10 = new Label();
+            panel13 = new Panel();
+            pictureBox9 = new PictureBox();
+            btnReturnItems = new Button();
+            label16 = new Label();
+            panel12 = new Panel();
+            pictureBox10 = new PictureBox();
+            btnIE2 = new Button();
+            label15 = new Label();
+            panel11 = new Panel();
+            pictureBox6 = new PictureBox();
+            btnVE = new Button();
+            label9 = new Label();
+            panel10 = new Panel();
+            pictureBox5 = new PictureBox();
             btnAE = new Button();
             label8 = new Label();
-            btnRI = new Button();
-            btnVE = new Button();
-            btnAE = new Button();
-            pictureBox7 = new PictureBox();
-            pictureBox6 = new PictureBox();
-            pictureBox5 = new PictureBox();
-            roundedPanel1 = new RoundedPanel();
-            pictureBox6 = new PictureBox();
-            label9 = new Label();
-            btnVE = new Button();
             label1 = new Label();
             panel6 = new Panel();
-            pictureBox7 = new PictureBox();
-            label10 = new Label();
-            btnRI = new Button();
-            label2 = new Label();
+            btnIR = new Button();
+            btnRI2 = new Button();
+            btnRE = new Button();
+            btnIE = new Button();
+            btnAE2 = new Button();
+            btnER = new Button();
+            btnDO = new Button();
             panel7 = new Panel();
-            label3 = new Label();
-            label11 = new Label();
-            panel9 = new Panel();
-            label13 = new Label();
             label12 = new Label();
+            label11 = new Label();
+            panel8 = new Panel();
+            panel9 = new Panel();
+            lblIE = new Label();
+            label13 = new Label();
+            pictureBox8 = new PictureBox();
+            btnLOGOUT = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -82,292 +95,260 @@
             panel3.SuspendLayout();
             panel4.SuspendLayout();
             panel5.SuspendLayout();
-            panel8.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
-            roundedPanel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
-            panel6.SuspendLayout();
+            panel14.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
-            panel7.SuspendLayout();
+            panel13.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            panel12.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
+            panel11.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
+            panel10.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            panel6.SuspendLayout();
+            panel8.SuspendLayout();
             panel9.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
             SuspendLayout();
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Impact", 25.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.Transparent;
+            label2.Location = new Point(15, 9);
+            label2.Name = "label2";
+            label2.Size = new Size(341, 54);
+            label2.TabIndex = 1;
+            label2.Text = "HARVARD COLLEGE ";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.ForeColor = SystemColors.ButtonHighlight;
+            label3.Location = new Point(15, 56);
+            label3.Name = "label3";
+            label3.Size = new Size(388, 28);
+            label3.TabIndex = 2;
+            label3.Text = " Equipment Inventory Management System";
             // 
             // panel1
             // 
-            panel1.BackColor = Color.FromArgb(32, 41, 56);
+            panel1.BackColor = Color.DarkSlateBlue;
             panel1.Controls.Add(lblTE);
             panel1.Controls.Add(label4);
             panel1.Controls.Add(pictureBox1);
-            panel1.Location = new Point(57, 106);
-            panel1.Margin = new Padding(3, 2, 3, 2);
+            panel1.Location = new Point(400, 115);
             panel1.Name = "panel1";
-            panel1.Size = new Size(332, 118);
+            panel1.Size = new Size(259, 138);
             panel1.TabIndex = 3;
-            panel1.Paint += panel1_Paint;
             // 
             // lblTE
             // 
             lblTE.AutoSize = true;
             lblTE.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblTE.ForeColor = Color.AliceBlue;
-            lblTE.Location = new Point(142, 74);
+            lblTE.ForeColor = Color.Lime;
+            lblTE.Location = new Point(111, 77);
             lblTE.Name = "lblTE";
-            lblTE.Size = new Size(27, 29);
+            lblTE.Size = new Size(33, 37);
             lblTE.TabIndex = 2;
-            lblTE.Text = "--";
+            lblTE.Text = "0";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.Honeydew;
-            label4.Location = new Point(68, 34);
+            label4.Font = new Font("Impact", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.White;
+            label4.Location = new Point(55, 42);
             label4.Name = "label4";
-            label4.Size = new Size(169, 29);
+            label4.Size = new Size(140, 25);
             label4.TabIndex = 1;
             label4.Text = "Total Equipment";
             // 
             // pictureBox1
             // 
-            pictureBox1.BackColor = Color.FromArgb(192, 255, 255);
+            pictureBox1.BackColor = Color.Transparent;
             pictureBox1.BackgroundImageLayout = ImageLayout.Center;
             pictureBox1.ErrorImage = null;
             pictureBox1.Image = Properties.Resources.package1;
             pictureBox1.InitialImage = null;
-            pictureBox1.Location = new Point(148, 14);
-            pictureBox1.Margin = new Padding(3, 2, 3, 2);
+            pictureBox1.Location = new Point(111, 15);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(24, 18);
+            pictureBox1.Size = new Size(28, 24);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.circle_check2;
-            pictureBox2.Location = new Point(158, 14);
-            pictureBox2.Margin = new Padding(3, 2, 3, 2);
+            pictureBox2.Location = new Point(116, 15);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(27, 18);
+            pictureBox2.Size = new Size(31, 24);
             pictureBox2.TabIndex = 4;
             pictureBox2.TabStop = false;
             // 
             // pictureBox3
             // 
             pictureBox3.Image = Properties.Resources.triangle_exclamation_point1;
-            pictureBox3.Location = new Point(155, 11);
-            pictureBox3.Margin = new Padding(3, 2, 3, 2);
+            pictureBox3.Location = new Point(115, 15);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(28, 25);
+            pictureBox3.Size = new Size(32, 33);
             pictureBox3.TabIndex = 5;
             pictureBox3.TabStop = false;
             // 
             // pictureBox4
             // 
             pictureBox4.Image = Properties.Resources.clipboard_list1;
-            pictureBox4.Location = new Point(152, 13);
-            pictureBox4.Margin = new Padding(3, 2, 3, 2);
+            pictureBox4.Location = new Point(109, 15);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(25, 20);
+            pictureBox4.Size = new Size(29, 27);
             pictureBox4.TabIndex = 6;
             pictureBox4.TabStop = false;
             // 
             // panel2
             // 
-            panel2.BackColor = Color.FromArgb(32, 41, 56);
+            panel2.BackColor = Color.DarkSlateBlue;
             panel2.Controls.Add(lblAvail);
             panel2.Controls.Add(label5);
             panel2.Controls.Add(pictureBox2);
-            panel2.Location = new Point(517, 106);
-            panel2.Margin = new Padding(3, 2, 3, 2);
+            panel2.Location = new Point(719, 115);
             panel2.Name = "panel2";
-            panel2.Size = new Size(332, 118);
+            panel2.Size = new Size(252, 138);
             panel2.TabIndex = 7;
-            panel2.Paint += panel2_Paint;
             // 
             // lblAvail
             // 
             lblAvail.AutoSize = true;
             lblAvail.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblAvail.ForeColor = Color.AliceBlue;
-            lblAvail.Location = new Point(155, 74);
+            lblAvail.ForeColor = Color.Lime;
+            lblAvail.Location = new Point(114, 77);
             lblAvail.Name = "lblAvail";
-            lblAvail.Size = new Size(27, 29);
+            lblAvail.Size = new Size(33, 37);
             lblAvail.TabIndex = 6;
-            lblAvail.Text = "--";
+            lblAvail.Text = "0";
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label5.ForeColor = Color.Honeydew;
-            label5.Location = new Point(115, 34);
+            label5.Font = new Font("Impact", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.White;
+            label5.Location = new Point(81, 42);
             label5.Name = "label5";
-            label5.Size = new Size(109, 29);
+            label5.Size = new Size(93, 25);
             label5.TabIndex = 5;
             label5.Text = "AVAILABLE";
             // 
             // panel3
             // 
-            panel3.BackColor = Color.FromArgb(32, 41, 56);
+            panel3.BackColor = Color.DarkSlateBlue;
             panel3.Controls.Add(lblISSUE);
             panel3.Controls.Add(label7);
             panel3.Controls.Add(pictureBox4);
-            panel3.Location = new Point(1454, 106);
-            panel3.Margin = new Padding(3, 2, 3, 2);
+            panel3.Location = new Point(1637, 115);
             panel3.Name = "panel3";
-            panel3.Size = new Size(332, 118);
+            panel3.Size = new Size(252, 138);
             panel3.TabIndex = 8;
-            panel3.Paint += panel3_Paint;
             // 
             // lblISSUE
             // 
             lblISSUE.AutoSize = true;
             lblISSUE.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblISSUE.ForeColor = Color.AliceBlue;
-            lblISSUE.Location = new Point(152, 75);
+            lblISSUE.ForeColor = Color.Blue;
+            lblISSUE.Location = new Point(109, 77);
             lblISSUE.Name = "lblISSUE";
-            lblISSUE.Size = new Size(27, 29);
+            lblISSUE.Size = new Size(33, 37);
             lblISSUE.TabIndex = 8;
-            lblISSUE.Text = "--";
+            lblISSUE.Text = "0";
             // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label7.ForeColor = Color.Honeydew;
-            label7.Location = new Point(90, 35);
+            label7.Font = new Font("Impact", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.White;
+            label7.Location = new Point(63, 42);
             label7.Name = "label7";
-            label7.Size = new Size(147, 29);
+            label7.Size = new Size(123, 25);
             label7.TabIndex = 7;
             label7.Text = "Issue Reports";
             // 
             // panel4
             // 
-            panel4.BackColor = Color.FromArgb(32, 41, 56);
+            panel4.BackColor = Color.DarkSlateBlue;
             panel4.Controls.Add(lblDam);
             panel4.Controls.Add(label6);
             panel4.Controls.Add(pictureBox3);
-            panel4.Location = new Point(1009, 106);
-            panel4.Margin = new Padding(3, 2, 3, 2);
+            panel4.Location = new Point(1035, 115);
             panel4.Name = "panel4";
-            panel4.Size = new Size(332, 118);
+            panel4.Size = new Size(252, 138);
             panel4.TabIndex = 9;
-            panel4.Paint += panel4_Paint;
             // 
             // lblDam
             // 
             lblDam.AutoSize = true;
             lblDam.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblDam.ForeColor = Color.AliceBlue;
-            lblDam.Location = new Point(152, 74);
+            lblDam.ForeColor = Color.Red;
+            lblDam.Location = new Point(114, 77);
             lblDam.Name = "lblDam";
-            lblDam.Size = new Size(27, 29);
+            lblDam.Size = new Size(33, 37);
             lblDam.TabIndex = 7;
-            lblDam.Text = "--";
+            lblDam.Text = "0";
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label6.ForeColor = Color.Honeydew;
-            label6.Location = new Point(114, 34);
+            label6.Font = new Font("Impact", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.White;
+            label6.Location = new Point(85, 42);
             label6.Name = "label6";
-            label6.Size = new Size(105, 29);
+            label6.Size = new Size(88, 25);
             label6.TabIndex = 6;
             label6.Text = "Damaged";
             // 
             // panel5
             // 
-            panel5.BackColor = Color.FromArgb(32, 41, 56);
-            panel5.Controls.Add(label14);
-            panel5.Controls.Add(roundedPanel2);
-            panel5.Controls.Add(panel8);
-            panel5.Controls.Add(roundedPanel1);
-            panel5.BackColor = Color.Thistle;
-            panel5.Controls.Add(label10);
-            panel5.Controls.Add(label9);
-            panel5.Controls.Add(label8);
-            panel5.Controls.Add(btnRI);
-            panel5.Controls.Add(btnVE);
-            panel5.Controls.Add(btnAE);
-            panel5.Controls.Add(pictureBox7);
-            panel5.Controls.Add(pictureBox6);
-            panel5.Controls.Add(pictureBox5);
+            panel5.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            panel5.BackColor = Color.MediumSlateBlue;
+            panel5.Controls.Add(panel14);
+            panel5.Controls.Add(panel13);
+            panel5.Controls.Add(panel12);
+            panel5.Controls.Add(panel11);
+            panel5.Controls.Add(panel10);
             panel5.Controls.Add(label1);
-            panel5.Controls.Add(panel6);
-            panel5.Location = new Point(57, 258);
-            panel5.Margin = new Padding(3, 2, 3, 2);
+            panel5.Location = new Point(367, 275);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1729, 343);
+            panel5.Size = new Size(1556, 289);
             panel5.TabIndex = 10;
-            panel5.Paint += panel5_Paint;
             // 
-            // label14
+            // panel14
             // 
-            label14.AutoSize = true;
-            label14.ForeColor = Color.AliceBlue;
-            label14.Location = new Point(49, 54);
-            label14.Name = "label14";
-            label14.Size = new Size(214, 15);
-            label14.TabIndex = 13;
-            label14.Text = "Common inventory management tasks";
+            panel14.BackColor = Color.Indigo;
+            panel14.Controls.Add(pictureBox7);
+            panel14.Controls.Add(btnRI);
+            panel14.Controls.Add(label10);
+            panel14.Location = new Point(1270, 48);
+            panel14.Name = "panel14";
+            panel14.Size = new Size(252, 222);
+            panel14.TabIndex = 22;
             // 
-            // roundedPanel2
+            // pictureBox7
             // 
-            roundedPanel2.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            roundedPanel2.BackColor = Color.FromArgb(32, 41, 56);
-            roundedPanel2.BorderStyle = BorderStyle.FixedSingle;
-            roundedPanel2.Location = new Point(49, 81);
-            roundedPanel2.Name = "roundedPanel2";
-            roundedPanel2.Size = new Size(1648, 10);
-            roundedPanel2.TabIndex = 9;
+            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
+            pictureBox7.Location = new Point(69, 10);
+            pictureBox7.Name = "pictureBox7";
+            pictureBox7.Size = new Size(112, 112);
+            pictureBox7.SizeMode = PictureBoxSizeMode.AutoSize;
+            pictureBox7.TabIndex = 3;
+            pictureBox7.TabStop = false;
             // 
-            // panel8
-            // 
-            panel8.BackColor = Color.FromArgb(17, 23, 29);
-            panel8.Controls.Add(btnAE);
-            panel8.Controls.Add(label8);
-            panel8.Controls.Add(pictureBox5);
-            panel8.Location = new Point(28, 106);
-            panel8.Name = "panel8";
-            panel8.Size = new Size(520, 208);
-            panel8.TabIndex = 12;
-            panel8.Paint += panel8_Paint;
-            // 
-            // btnAE
-            // 
-            btnAE.BackColor = Color.DodgerBlue;
-            btnAE.FlatStyle = FlatStyle.Popup;
-            btnAE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAE.ForeColor = Color.OldLace;
-            btnAE.Location = new Point(18, 145);
-            btnAE.Margin = new Padding(3, 2, 3, 2);
-            btnAE.Name = "btnAE";
-            btnAE.Size = new Size(115, 28);
-            btnAE.TabIndex = 5;
-            btnAE.Text = "Add Equipment";
-            btnAE.UseVisualStyleBackColor = false;
-            btnAE.Click += btnAE_Click;
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label8.ForeColor = Color.Transparent;
-            label8.Location = new Point(18, 175);
-            label8.Name = "label8";
-            label8.Size = new Size(128, 19);
-            label8.TabIndex = 8;
-            label8.Text = "Register new Items";
-            // 
-            // pictureBox5
             // btnRI
             // 
-            btnRI.BackColor = Color.Aqua;
+            btnRI.BackColor = Color.Red;
             btnRI.FlatStyle = FlatStyle.Popup;
             btnRI.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnRI.ForeColor = Color.DarkBlue;
-            btnRI.Location = new Point(575, 219);
+            btnRI.ForeColor = Color.White;
+            btnRI.Location = new Point(69, 131);
             btnRI.Name = "btnRI";
             btnRI.Size = new Size(131, 38);
             btnRI.TabIndex = 7;
@@ -375,13 +356,136 @@
             btnRI.UseVisualStyleBackColor = false;
             btnRI.Click += btnRI_Click;
             // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.White;
+            label10.Location = new Point(53, 176);
+            label10.Name = "label10";
+            label10.Size = new Size(147, 23);
+            label10.TabIndex = 10;
+            label10.Text = "Submit a problem";
+            // 
+            // panel13
+            // 
+            panel13.BackColor = Color.Indigo;
+            panel13.Controls.Add(pictureBox9);
+            panel13.Controls.Add(btnReturnItems);
+            panel13.Controls.Add(label16);
+            panel13.Location = new Point(977, 48);
+            panel13.Name = "panel13";
+            panel13.Size = new Size(252, 222);
+            panel13.TabIndex = 21;
+            // 
+            // pictureBox9
+            // 
+            pictureBox9.Anchor = AnchorStyles.None;
+            pictureBox9.Image = (Image)resources.GetObject("pictureBox9.Image");
+            pictureBox9.Location = new Point(71, 10);
+            pictureBox9.Name = "pictureBox9";
+            pictureBox9.Size = new Size(112, 112);
+            pictureBox9.SizeMode = PictureBoxSizeMode.AutoSize;
+            pictureBox9.TabIndex = 11;
+            pictureBox9.TabStop = false;
+            // 
+            // btnReturnItems
+            // 
+            btnReturnItems.BackColor = Color.DarkOrange;
+            btnReturnItems.FlatStyle = FlatStyle.Popup;
+            btnReturnItems.Font = new Font("Impact", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnReturnItems.Location = new Point(65, 133);
+            btnReturnItems.Name = "btnReturnItems";
+            btnReturnItems.Size = new Size(131, 38);
+            btnReturnItems.TabIndex = 13;
+            btnReturnItems.Text = "Return Items";
+            btnReturnItems.UseVisualStyleBackColor = false;
+            btnReturnItems.Click += btnReturnItems_Click;
+            // 
+            // label16
+            // 
+            label16.AutoSize = true;
+            label16.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label16.ForeColor = Color.White;
+            label16.Location = new Point(17, 176);
+            label16.Name = "label16";
+            label16.Size = new Size(213, 23);
+            label16.TabIndex = 16;
+            label16.Text = "Manage return equipment";
+            // 
+            // panel12
+            // 
+            panel12.BackColor = Color.Indigo;
+            panel12.Controls.Add(pictureBox10);
+            panel12.Controls.Add(btnIE2);
+            panel12.Controls.Add(label15);
+            panel12.Location = new Point(668, 48);
+            panel12.Name = "panel12";
+            panel12.Size = new Size(252, 222);
+            panel12.TabIndex = 20;
+            // 
+            // pictureBox10
+            // 
+            pictureBox10.Image = (Image)resources.GetObject("pictureBox10.Image");
+            pictureBox10.Location = new Point(69, 10);
+            pictureBox10.Name = "pictureBox10";
+            pictureBox10.Size = new Size(112, 112);
+            pictureBox10.SizeMode = PictureBoxSizeMode.AutoSize;
+            pictureBox10.TabIndex = 12;
+            pictureBox10.TabStop = false;
+            // 
+            // btnIE2
+            // 
+            btnIE2.BackColor = Color.DarkTurquoise;
+            btnIE2.FlatStyle = FlatStyle.Popup;
+            btnIE2.Font = new Font("Impact", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnIE2.Location = new Point(43, 130);
+            btnIE2.Name = "btnIE2";
+            btnIE2.Size = new Size(162, 38);
+            btnIE2.TabIndex = 14;
+            btnIE2.Text = "Issue Equipment";
+            btnIE2.UseVisualStyleBackColor = false;
+            btnIE2.Click += btnIE2_Click;
+            // 
+            // label15
+            // 
+            label15.AutoSize = true;
+            label15.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label15.ForeColor = Color.White;
+            label15.Location = new Point(50, 176);
+            label15.Name = "label15";
+            label15.Size = new Size(155, 23);
+            label15.TabIndex = 15;
+            label15.Text = "Assign to borrower";
+            // 
+            // panel11
+            // 
+            panel11.BackColor = Color.Indigo;
+            panel11.Controls.Add(pictureBox6);
+            panel11.Controls.Add(btnVE);
+            panel11.Controls.Add(label9);
+            panel11.Location = new Point(352, 48);
+            panel11.Name = "panel11";
+            panel11.Size = new Size(252, 222);
+            panel11.TabIndex = 19;
+            // 
+            // pictureBox6
+            // 
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.Location = new Point(67, 13);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(112, 112);
+            pictureBox6.SizeMode = PictureBoxSizeMode.AutoSize;
+            pictureBox6.TabIndex = 2;
+            pictureBox6.TabStop = false;
+            // 
             // btnVE
             // 
-            btnVE.BackColor = Color.Aqua;
+            btnVE.BackColor = Color.RoyalBlue;
             btnVE.FlatStyle = FlatStyle.Popup;
             btnVE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnVE.ForeColor = Color.DarkBlue;
-            btnVE.Location = new Point(334, 219);
+            btnVE.ForeColor = Color.White;
+            btnVE.Location = new Point(57, 131);
             btnVE.Name = "btnVE";
             btnVE.Size = new Size(131, 38);
             btnVE.TabIndex = 6;
@@ -389,240 +493,309 @@
             btnVE.UseVisualStyleBackColor = false;
             btnVE.Click += btnVE_Click;
             // 
-            // btnAE
+            // label9
             // 
-            btnAE.BackColor = Color.Aqua;
-            btnAE.FlatStyle = FlatStyle.Popup;
-            btnAE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAE.ForeColor = Color.Navy;
-            btnAE.Location = new Point(99, 219);
-            btnAE.Name = "btnAE";
-            btnAE.Size = new Size(131, 38);
-            btnAE.TabIndex = 5;
-            btnAE.Text = "Add Equipment";
-            btnAE.UseVisualStyleBackColor = false;
-            btnAE.Click += btnAE_Click;
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.White;
+            label9.Location = new Point(57, 176);
+            label9.Name = "label9";
+            label9.Size = new Size(145, 23);
+            label9.TabIndex = 9;
+            label9.Text = "Browse Inventory";
+            // 
+            // panel10
+            // 
+            panel10.BackColor = Color.Indigo;
+            panel10.Controls.Add(pictureBox5);
+            panel10.Controls.Add(btnAE);
+            panel10.Controls.Add(label8);
+            panel10.Location = new Point(33, 48);
+            panel10.Name = "panel10";
+            panel10.Size = new Size(259, 222);
+            panel10.TabIndex = 18;
+            // 
+            // pictureBox5
             // 
             pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(21, 16);
-            pictureBox5.Margin = new Padding(3, 2, 3, 2);
+            pictureBox5.Location = new Point(69, 15);
             pictureBox5.Name = "pictureBox5";
             pictureBox5.Size = new Size(112, 112);
             pictureBox5.SizeMode = PictureBoxSizeMode.AutoSize;
             pictureBox5.TabIndex = 1;
             pictureBox5.TabStop = false;
             // 
-            // roundedPanel1
+            // btnAE
             // 
-            roundedPanel1.BackColor = Color.FromArgb(17, 23, 29);
-            roundedPanel1.Controls.Add(pictureBox6);
-            roundedPanel1.Controls.Add(label9);
-            roundedPanel1.Controls.Add(btnVE);
-            roundedPanel1.Location = new Point(600, 106);
-            roundedPanel1.Name = "roundedPanel1";
-            roundedPanel1.Size = new Size(520, 208);
-            roundedPanel1.TabIndex = 11;
+            btnAE.BackColor = Color.LawnGreen;
+            btnAE.FlatStyle = FlatStyle.Popup;
+            btnAE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnAE.ForeColor = Color.Black;
+            btnAE.Location = new Point(51, 136);
+            btnAE.Name = "btnAE";
+            btnAE.Size = new Size(145, 38);
+            btnAE.TabIndex = 5;
+            btnAE.Text = "+Add Equipment";
+            btnAE.UseVisualStyleBackColor = false;
+            btnAE.Click += btnAE_Click;
             // 
-            // pictureBox6
+            // label8
             // 
-            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
-            pictureBox6.Location = new Point(12, 16);
-            pictureBox6.Margin = new Padding(3, 2, 3, 2);
-            pictureBox6.Name = "pictureBox6";
-            pictureBox6.Size = new Size(112, 112);
-            pictureBox6.SizeMode = PictureBoxSizeMode.AutoSize;
-            pictureBox6.TabIndex = 2;
-            pictureBox6.TabStop = false;
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label9.ForeColor = Color.Transparent;
-            label9.Location = new Point(18, 175);
-            label9.Name = "label9";
-            label9.Size = new Size(118, 19);
-            label9.TabIndex = 9;
-            label9.Text = "Browse Inventory";
-            // 
-            // btnVE
-            // 
-            btnVE.BackColor = Color.FromArgb(0, 192, 0);
-            btnVE.FlatStyle = FlatStyle.Popup;
-            btnVE.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnVE.ForeColor = Color.White;
-            btnVE.Location = new Point(15, 145);
-            btnVE.Margin = new Padding(3, 2, 3, 2);
-            btnVE.Name = "btnVE";
-            btnVE.Size = new Size(124, 28);
-            btnVE.TabIndex = 6;
-            btnVE.Text = "View Equipment";
-            btnVE.UseVisualStyleBackColor = false;
-            btnVE.Click += btnVE_Click;
+            label8.AutoSize = true;
+            label8.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.White;
+            label8.Location = new Point(51, 176);
+            label8.Name = "label8";
+            label8.Size = new Size(156, 23);
+            label8.TabIndex = 8;
+            label8.Text = "Register new Items";
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Impact", 19.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Honeydew;
-            label1.Location = new Point(49, 11);
+            label1.Location = new Point(11, 3);
             label1.Name = "label1";
-            label1.Size = new Size(162, 34);
+            label1.Size = new Size(203, 42);
             label1.TabIndex = 0;
             label1.Text = "Quick Access";
             // 
             // panel6
             // 
-            panel6.BackColor = Color.FromArgb(17, 23, 29);
-            panel6.Controls.Add(pictureBox7);
-            panel6.Controls.Add(label10);
-            panel6.Controls.Add(btnRI);
-            panel6.Location = new Point(1177, 106);
+            panel6.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+            panel6.BackColor = Color.MediumSlateBlue;
+            panel6.Controls.Add(btnIR);
+            panel6.Controls.Add(btnRI2);
+            panel6.Controls.Add(btnRE);
+            panel6.Controls.Add(btnIE);
+            panel6.Controls.Add(btnAE2);
+            panel6.Controls.Add(btnER);
+            panel6.Controls.Add(btnDO);
+            panel6.Controls.Add(panel7);
+            panel6.Controls.Add(label12);
+            panel6.Controls.Add(label11);
+            panel6.Location = new Point(-1, 0);
             panel6.Name = "panel6";
-            panel6.Size = new Size(520, 208);
+            panel6.Size = new Size(351, 1056);
             panel6.TabIndex = 11;
-            panel6.Paint += panel6_Paint;
             // 
-            // pictureBox7
+            // btnIR
             // 
-            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
-            pictureBox7.Location = new Point(20, 16);
-            pictureBox7.Margin = new Padding(3, 2, 3, 2);
-            pictureBox7.Name = "pictureBox7";
-            pictureBox7.Size = new Size(112, 112);
-            pictureBox7.SizeMode = PictureBoxSizeMode.AutoSize;
-            pictureBox7.TabIndex = 3;
-            pictureBox7.TabStop = false;
+            btnIR.BackColor = Color.Thistle;
+            btnIR.FlatStyle = FlatStyle.Popup;
+            btnIR.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnIR.ForeColor = Color.White;
+            btnIR.Location = new Point(50, 538);
+            btnIR.Name = "btnIR";
+            btnIR.Size = new Size(236, 51);
+            btnIR.TabIndex = 9;
+            btnIR.Text = "Issue Report";
+            btnIR.UseVisualStyleBackColor = false;
+            btnIR.Click += btnIR_Click;
             // 
-            // label10
+            // btnRI2
             // 
-            label10.AutoSize = true;
-            label10.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.ForeColor = Color.Transparent;
-            label10.Location = new Point(20, 175);
-            label10.Name = "label10";
-            label10.Size = new Size(121, 19);
-            label10.TabIndex = 10;
-            label10.Text = "Submit a problem";
+            btnRI2.BackColor = Color.Thistle;
+            btnRI2.FlatStyle = FlatStyle.Popup;
+            btnRI2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRI2.ForeColor = Color.White;
+            btnRI2.Location = new Point(50, 479);
+            btnRI2.Name = "btnRI2";
+            btnRI2.Size = new Size(236, 51);
+            btnRI2.TabIndex = 8;
+            btnRI2.Text = "Report Issue";
+            btnRI2.UseVisualStyleBackColor = false;
+            btnRI2.Click += btnRI2_Click;
             // 
-            // btnRI
+            // btnRE
             // 
-            btnRI.BackColor = Color.FromArgb(192, 0, 0);
-            btnRI.FlatStyle = FlatStyle.Popup;
-            btnRI.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnRI.ForeColor = Color.AliceBlue;
-            btnRI.Location = new Point(20, 145);
-            btnRI.Margin = new Padding(3, 2, 3, 2);
-            btnRI.Name = "btnRI";
-            btnRI.Size = new Size(115, 28);
-            btnRI.TabIndex = 7;
-            btnRI.Text = "Report Issue";
-            btnRI.UseVisualStyleBackColor = false;
-            btnRI.Click += btnRI_Click;
+            btnRE.BackColor = Color.Thistle;
+            btnRE.FlatStyle = FlatStyle.Popup;
+            btnRE.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRE.ForeColor = Color.White;
+            btnRE.Location = new Point(50, 420);
+            btnRE.Name = "btnRE";
+            btnRE.Size = new Size(236, 51);
+            btnRE.TabIndex = 7;
+            btnRE.Text = "Return Equipment";
+            btnRE.UseVisualStyleBackColor = false;
+            btnRE.Click += btnRE_Click;
             // 
-            // label2
+            // btnIE
             // 
-            label2.AutoSize = true;
-            label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Imprint MT Shadow", 24F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
-            label2.ForeColor = SystemColors.ButtonFace;
-            label2.Location = new Point(628, 8);
-            label2.Name = "label2";
-            label2.Size = new Size(333, 38);
-            label2.TabIndex = 1;
-            label2.Text = "STI College Caloocan";
-            label2.Click += label2_Click;
+            btnIE.BackColor = Color.Thistle;
+            btnIE.FlatStyle = FlatStyle.Popup;
+            btnIE.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnIE.ForeColor = Color.White;
+            btnIE.Location = new Point(50, 363);
+            btnIE.Name = "btnIE";
+            btnIE.Size = new Size(236, 51);
+            btnIE.TabIndex = 6;
+            btnIE.Text = "Issue Equipment";
+            btnIE.UseVisualStyleBackColor = false;
+            btnIE.Click += btnIE_Click;
+            // 
+            // btnAE2
+            // 
+            btnAE2.BackColor = Color.Thistle;
+            btnAE2.FlatStyle = FlatStyle.Popup;
+            btnAE2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnAE2.ForeColor = Color.White;
+            btnAE2.Location = new Point(50, 306);
+            btnAE2.Name = "btnAE2";
+            btnAE2.Size = new Size(236, 51);
+            btnAE2.TabIndex = 5;
+            btnAE2.Text = "Add Equipment";
+            btnAE2.UseVisualStyleBackColor = false;
+            btnAE2.Click += btnAE2_Click;
+            // 
+            // btnER
+            // 
+            btnER.BackColor = Color.Thistle;
+            btnER.FlatStyle = FlatStyle.Popup;
+            btnER.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnER.ForeColor = Color.White;
+            btnER.Location = new Point(50, 249);
+            btnER.Name = "btnER";
+            btnER.Size = new Size(236, 51);
+            btnER.TabIndex = 4;
+            btnER.Text = "Equipment Records";
+            btnER.UseVisualStyleBackColor = false;
+            btnER.Click += btnER_Click;
+            // 
+            // btnDO
+            // 
+            btnDO.BackColor = Color.Thistle;
+            btnDO.FlatStyle = FlatStyle.Popup;
+            btnDO.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnDO.ForeColor = Color.White;
+            btnDO.Location = new Point(50, 192);
+            btnDO.Name = "btnDO";
+            btnDO.Size = new Size(236, 51);
+            btnDO.TabIndex = 3;
+            btnDO.Text = "Dashboard Overview";
+            btnDO.UseVisualStyleBackColor = false;
+            btnDO.Click += btnDO_Click;
             // 
             // panel7
             // 
-            panel7.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            panel7.BackColor = Color.FromArgb(32, 41, 56);
-            panel7.BackgroundImageLayout = ImageLayout.Stretch;
-            panel7.Controls.Add(label3);
-            panel7.Controls.Add(label11);
-            panel7.Controls.Add(label2);
-            panel7.Location = new Point(2, 1);
+            panel7.BackColor = Color.Aqua;
+            panel7.Location = new Point(36, 125);
             panel7.Name = "panel7";
-            panel7.Size = new Size(1806, 100);
-            panel7.TabIndex = 11;
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label3.ForeColor = Color.AliceBlue;
-            label3.Location = new Point(640, 55);
-            label3.Name = "label3";
-            label3.Size = new Size(304, 21);
-            label3.TabIndex = 4;
-            label3.Text = "Equipment Inventory Management system";
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.Font = new Font("Stencil", 26.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label11.ForeColor = SystemColors.ButtonFace;
-            label11.Location = new Point(65, 8);
-            label11.Name = "label11";
-            label11.Size = new Size(159, 84);
-            label11.TabIndex = 3;
-            label11.Text = "DASH \r\n   BOARD";
-            // 
-            // panel9
-            // 
-            panel9.BackColor = Color.FromArgb(32, 41, 56);
-            panel9.Controls.Add(label13);
-            panel9.Controls.Add(label12);
-            panel9.ForeColor = Color.AliceBlue;
-            panel9.Location = new Point(57, 617);
-            panel9.Name = "panel9";
-            panel9.Size = new Size(1729, 84);
-            panel9.TabIndex = 12;
-            panel9.Paint += panel9_Paint;
-            // 
-            // label13
-            // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label13.Location = new Point(20, 56);
-            label13.Name = "label13";
-            label13.Size = new Size(772, 21);
-            label13.TabIndex = 1;
-            label13.Text = "The Equipment Inventory Management System helps manage, monitor, and track school equipment efficiently.";
-            label13.Click += label13_Click;
+            panel7.Size = new Size(263, 13);
+            panel7.TabIndex = 2;
             // 
             // label12
             // 
             label12.AutoSize = true;
-            label12.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label12.ForeColor = Color.AliceBlue;
-            label12.Location = new Point(15, 9);
+            label12.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.ForeColor = Color.Aqua;
+            label12.Location = new Point(50, 101);
             label12.Name = "label12";
-            label12.Size = new Size(402, 47);
-            label12.TabIndex = 0;
-            label12.Text = "How the System Works";
+            label12.Size = new Size(182, 18);
+            label12.TabIndex = 1;
+            label12.Text = "SCHOOL INVENTORY";
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("Verdana", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = SystemColors.ButtonHighlight;
+            label11.Location = new Point(39, 56);
+            label11.Name = "label11";
+            label11.Size = new Size(260, 41);
+            label11.TabIndex = 0;
+            label11.Text = "DASHBOARD";
+            // 
+            // panel8
+            // 
+            panel8.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            panel8.BackColor = Color.MediumSlateBlue;
+            panel8.Controls.Add(btnLOGOUT);
+            panel8.Controls.Add(label3);
+            panel8.Controls.Add(label2);
+            panel8.Location = new Point(367, 0);
+            panel8.Name = "panel8";
+            panel8.Size = new Size(1556, 97);
+            panel8.TabIndex = 12;
+            // 
+            // panel9
+            // 
+            panel9.BackColor = Color.DarkSlateBlue;
+            panel9.Controls.Add(lblIE);
+            panel9.Controls.Add(label13);
+            panel9.Controls.Add(pictureBox8);
+            panel9.Location = new Point(1344, 115);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(252, 138);
+            panel9.TabIndex = 13;
+            // 
+            // lblIE
+            // 
+            lblIE.AutoSize = true;
+            lblIE.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblIE.ForeColor = Color.Yellow;
+            lblIE.Location = new Point(111, 77);
+            lblIE.Name = "lblIE";
+            lblIE.Size = new Size(33, 37);
+            lblIE.TabIndex = 2;
+            lblIE.Text = "0";
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("Impact", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label13.ForeColor = Color.White;
+            label13.Location = new Point(48, 42);
+            label13.Name = "label13";
+            label13.Size = new Size(160, 25);
+            label13.TabIndex = 1;
+            label13.Text = "ISSUED EQUIPMENT";
+            // 
+            // pictureBox8
+            // 
+            pictureBox8.BackColor = Color.Transparent;
+            pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
+            pictureBox8.Location = new Point(111, 10);
+            pictureBox8.Name = "pictureBox8";
+            pictureBox8.Size = new Size(36, 29);
+            pictureBox8.TabIndex = 0;
+            pictureBox8.TabStop = false;
+            // 
+            // btnLOGOUT
+            // 
+            btnLOGOUT.BackColor = Color.Salmon;
+            btnLOGOUT.FlatStyle = FlatStyle.Popup;
+            btnLOGOUT.Font = new Font("Segoe UI Semibold", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLOGOUT.Image = (Image)resources.GetObject("btnLOGOUT.Image");
+            btnLOGOUT.Location = new Point(1415, 22);
+            btnLOGOUT.Name = "btnLOGOUT";
+            btnLOGOUT.Size = new Size(107, 41);
+            btnLOGOUT.TabIndex = 3;
+            btnLOGOUT.Text = "Logout";
+            btnLOGOUT.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnLOGOUT.UseVisualStyleBackColor = false;
+            btnLOGOUT.Click += btnLOGOUT_Click;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(17, 23, 39);
-            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackColor = Color.SteelBlue;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1810, 820);
-            Controls.Add(panel9);
-            Controls.Add(panel7);
-            Controls.Add(panel5);
-            Controls.Add(panel4);
+            ClientSize = new Size(1924, 1055);
             Controls.Add(panel3);
-            Controls.Add(panel2);
+            Controls.Add(panel9);
             Controls.Add(panel1);
-            ForeColor = Color.Navy;
-            Margin = new Padding(3, 2, 3, 2);
+            Controls.Add(panel4);
+            Controls.Add(panel2);
+            Controls.Add(panel8);
+            Controls.Add(panel6);
+            Controls.Add(panel5);
             Name = "Form1";
             Text = "Campus Equipments";
             WindowState = FormWindowState.Maximized;
-            Load += Form1_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -637,30 +810,40 @@
             panel4.PerformLayout();
             panel5.ResumeLayout(false);
             panel5.PerformLayout();
-            panel8.ResumeLayout(false);
-            panel8.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
-            roundedPanel1.ResumeLayout(false);
-            roundedPanel1.PerformLayout();
+            panel14.ResumeLayout(false);
+            panel14.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
+            panel13.ResumeLayout(false);
+            panel13.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            panel12.ResumeLayout(false);
+            panel12.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
+            panel11.ResumeLayout(false);
+            panel11.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
+            panel10.ResumeLayout(false);
+            panel10.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             panel6.ResumeLayout(false);
             panel6.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
-            panel7.ResumeLayout(false);
-            panel7.PerformLayout();
+            panel8.ResumeLayout(false);
+            panel8.PerformLayout();
             panel9.ResumeLayout(false);
             panel9.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
+        private Label label2;
+        private Label label3;
         private Panel panel1;
         private PictureBox pictureBox1;
         private PictureBox pictureBox2;
         private PictureBox pictureBox3;
         private PictureBox pictureBox4;
         private Panel panel2;
-        private Label label4;
         private Label label5;
         private Panel panel3;
         private Label label7;
@@ -681,17 +864,34 @@
         private Label label10;
         private Label label9;
         private Label label8;
+        private Label label4;
         private Panel panel6;
-        private Label label2;
-        private Panel panel7;
         private Label label11;
-        private RoundedPanel roundedPanel1;
+        private Label label12;
+        private Panel panel7;
+        private Button btnAE2;
+        private Button btnER;
+        private Button btnDO;
+        private Button btnIR;
+        private Button btnRI2;
+        private Button btnRE;
+        private Button btnIE;
         private Panel panel8;
         private Panel panel9;
+        private Label lblIE;
         private Label label13;
-        private Label label12;
-        private RoundedPanel roundedPanel2;
-        private Label label14;
-        private Label label3;
+        private PictureBox pictureBox8;
+        private PictureBox pictureBox10;
+        private PictureBox pictureBox9;
+        private Button btnIE2;
+        private Button btnReturnItems;
+        private Label label16;
+        private Label label15;
+        private Panel panel12;
+        private Panel panel11;
+        private Panel panel10;
+        private Panel panel13;
+        private Panel panel14;
+        private Button btnLOGOUT;
     }
 }

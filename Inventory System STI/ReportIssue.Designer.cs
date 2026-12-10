@@ -51,8 +51,7 @@
             // 
             // panel1
             // 
-            panel1.BackColor = Color.FromArgb(255, 201, 40);
-            panel1.BackColor = Color.DodgerBlue;
+            panel1.BackColor = Color.MediumSlateBlue;
             panel1.Controls.Add(ISSUEDESCRIPT);
             panel1.Controls.Add(cbLOCIR);
             panel1.Controls.Add(label8);
@@ -68,24 +67,16 @@
             panel1.Controls.Add(label3);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(label1);
-            panel1.Location = new Point(10, 9);
-            panel1.Margin = new Padding(3, 2, 3, 2);
+            panel1.Location = new Point(12, 28);
             panel1.Name = "panel1";
-            panel1.Size = new Size(938, 303);
-            panel1.Location = new Point(12, 12);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(1072, 404);
+            panel1.Size = new Size(1072, 399);
             panel1.TabIndex = 0;
             // 
             // ISSUEDESCRIPT
             // 
-            ISSUEDESCRIPT.Location = new Point(12, 213);
-            ISSUEDESCRIPT.Margin = new Padding(3, 2, 3, 2);
+            ISSUEDESCRIPT.Location = new Point(14, 254);
             ISSUEDESCRIPT.Name = "ISSUEDESCRIPT";
-            ISSUEDESCRIPT.Size = new Size(894, 82);
-            ISSUEDESCRIPT.Location = new Point(14, 284);
-            ISSUEDESCRIPT.Name = "ISSUEDESCRIPT";
-            ISSUEDESCRIPT.Size = new Size(1021, 108);
+            ISSUEDESCRIPT.Size = new Size(1021, 131);
             ISSUEDESCRIPT.TabIndex = 14;
             ISSUEDESCRIPT.Text = "";
             // 
@@ -93,11 +84,7 @@
             // 
             cbLOCIR.Font = new Font("Segoe UI", 12F);
             cbLOCIR.FormattingEnabled = true;
-            cbLOCIR.Location = new Point(296, 148);
-            cbLOCIR.Margin = new Padding(3, 2, 3, 2);
-            cbLOCIR.Name = "cbLOCIR";
-            cbLOCIR.Size = new Size(243, 29);
-            cbLOCIR.Location = new Point(338, 198);
+            cbLOCIR.Location = new Point(338, 173);
             cbLOCIR.Name = "cbLOCIR";
             cbLOCIR.Size = new Size(277, 36);
             cbLOCIR.TabIndex = 13;
@@ -106,10 +93,8 @@
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label8.Location = new Point(12, 190);
-            label8.Name = "label8";
-            label8.Size = new Size(135, 21);
-            label8.Location = new Point(14, 253);
+            label8.ForeColor = Color.White;
+            label8.Location = new Point(14, 223);
             label8.Name = "label8";
             label8.Size = new Size(168, 28);
             label8.TabIndex = 12;
@@ -119,10 +104,8 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.Location = new Point(296, 125);
-            label7.Name = "label7";
-            label7.Size = new Size(73, 21);
-            label7.Location = new Point(338, 167);
+            label7.ForeColor = Color.White;
+            label7.Location = new Point(338, 142);
             label7.Name = "label7";
             label7.Size = new Size(89, 28);
             label7.TabIndex = 11;
@@ -131,11 +114,7 @@
             // NameofReporter
             // 
             NameofReporter.Font = new Font("Segoe UI", 12F);
-            NameofReporter.Location = new Point(12, 150);
-            NameofReporter.Margin = new Padding(3, 2, 3, 2);
-            NameofReporter.Name = "NameofReporter";
-            NameofReporter.Size = new Size(240, 29);
-            NameofReporter.Location = new Point(14, 200);
+            NameofReporter.Location = new Point(14, 173);
             NameofReporter.Name = "NameofReporter";
             NameofReporter.Size = new Size(274, 34);
             NameofReporter.TabIndex = 10;
@@ -144,7 +123,7 @@
             // 
             cbISSUETYPE.Font = new Font("Segoe UI", 12F);
             cbISSUETYPE.FormattingEnabled = true;
-            cbISSUETYPE.Location = new Point(677, 198);
+            cbISSUETYPE.Location = new Point(677, 173);
             cbISSUETYPE.Name = "cbISSUETYPE";
             cbISSUETYPE.Size = new Size(358, 36);
             cbISSUETYPE.TabIndex = 9;
@@ -152,7 +131,7 @@
             // dateIR
             // 
             dateIR.Font = new Font("Segoe UI", 12F);
-            dateIR.Location = new Point(677, 115);
+            dateIR.Location = new Point(677, 84);
             dateIR.Name = "dateIR";
             dateIR.Size = new Size(358, 34);
             dateIR.TabIndex = 8;
@@ -160,7 +139,7 @@
             // tbENIR
             // 
             tbENIR.Font = new Font("Segoe UI", 12F);
-            tbENIR.Location = new Point(338, 115);
+            tbENIR.Location = new Point(338, 84);
             tbENIR.Name = "tbENIR";
             tbENIR.Size = new Size(277, 34);
             tbENIR.TabIndex = 7;
@@ -168,11 +147,7 @@
             // tbEIDIR
             // 
             tbEIDIR.Font = new Font("Segoe UI", 12F);
-            tbEIDIR.Location = new Point(12, 86);
-            tbEIDIR.Margin = new Padding(3, 2, 3, 2);
-            tbEIDIR.Name = "tbEIDIR";
-            tbEIDIR.Size = new Size(240, 29);
-            tbEIDIR.Location = new Point(14, 115);
+            tbEIDIR.Location = new Point(14, 89);
             tbEIDIR.Name = "tbEIDIR";
             tbEIDIR.Size = new Size(274, 34);
             tbEIDIR.TabIndex = 6;
@@ -181,10 +156,8 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label6.Location = new Point(12, 127);
-            label6.Name = "label6";
-            label6.Size = new Size(106, 21);
-            label6.Location = new Point(14, 169);
+            label6.ForeColor = Color.White;
+            label6.Location = new Point(14, 142);
             label6.Name = "label6";
             label6.Size = new Size(129, 28);
             label6.TabIndex = 5;
@@ -194,10 +167,8 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(592, 127);
-            label5.Name = "label5";
-            label5.Size = new Size(86, 21);
-            label5.Location = new Point(677, 169);
+            label5.ForeColor = Color.White;
+            label5.Location = new Point(677, 142);
             label5.Name = "label5";
             label5.Size = new Size(108, 28);
             label5.TabIndex = 4;
@@ -207,10 +178,8 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(592, 63);
-            label4.Name = "label4";
-            label4.Size = new Size(118, 21);
-            label4.Location = new Point(677, 84);
+            label4.ForeColor = Color.White;
+            label4.Location = new Point(677, 58);
             label4.Name = "label4";
             label4.Size = new Size(144, 28);
             label4.TabIndex = 3;
@@ -220,10 +189,8 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(12, 63);
-            label3.Name = "label3";
-            label3.Size = new Size(109, 21);
-            label3.Location = new Point(14, 84);
+            label3.ForeColor = Color.White;
+            label3.Location = new Point(14, 58);
             label3.Name = "label3";
             label3.Size = new Size(137, 28);
             label3.TabIndex = 2;
@@ -233,10 +200,8 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(296, 63);
-            label2.Name = "label2";
-            label2.Size = new Size(136, 21);
-            label2.Location = new Point(338, 84);
+            label2.ForeColor = Color.White;
+            label2.Location = new Point(338, 58);
             label2.Name = "label2";
             label2.Size = new Size(171, 28);
             label2.TabIndex = 1;
@@ -246,9 +211,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Impact", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(12, 7);
-            label1.Name = "label1";
-            label1.Size = new Size(244, 29);
+            label1.ForeColor = Color.White;
             label1.Location = new Point(14, 9);
             label1.Name = "label1";
             label1.Size = new Size(309, 37);
@@ -257,14 +220,10 @@
             // 
             // btnSUBMIT
             // 
-            btnSUBMIT.BackColor = Color.RoyalBlue;
+            btnSUBMIT.BackColor = Color.DodgerBlue;
             btnSUBMIT.FlatStyle = FlatStyle.Popup;
             btnSUBMIT.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnSUBMIT.Location = new Point(293, 325);
-            btnSUBMIT.Margin = new Padding(3, 2, 3, 2);
-            btnSUBMIT.Name = "btnSUBMIT";
-            btnSUBMIT.Size = new Size(130, 29);
-            btnSUBMIT.Location = new Point(335, 433);
+            btnSUBMIT.Location = new Point(734, 448);
             btnSUBMIT.Name = "btnSUBMIT";
             btnSUBMIT.Size = new Size(148, 39);
             btnSUBMIT.TabIndex = 1;
@@ -277,11 +236,7 @@
             btnCANCELIR.BackColor = Color.IndianRed;
             btnCANCELIR.FlatStyle = FlatStyle.Popup;
             btnCANCELIR.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnCANCELIR.Location = new Point(452, 325);
-            btnCANCELIR.Margin = new Padding(3, 2, 3, 2);
-            btnCANCELIR.Name = "btnCANCELIR";
-            btnCANCELIR.Size = new Size(122, 29);
-            btnCANCELIR.Location = new Point(517, 433);
+            btnCANCELIR.Location = new Point(908, 448);
             btnCANCELIR.Name = "btnCANCELIR";
             btnCANCELIR.Size = new Size(139, 39);
             btnCANCELIR.TabIndex = 2;
@@ -291,19 +246,14 @@
             // 
             // ReportIssue
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(17, 23, 39);
-            ClientSize = new Size(959, 374);
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.MidnightBlue;
+            BackColor = Color.DarkSlateBlue;
             ClientSize = new Size(1096, 499);
             Controls.Add(btnCANCELIR);
             Controls.Add(btnSUBMIT);
             Controls.Add(panel1);
             FormBorderStyle = FormBorderStyle.FixedSingle;
-            Margin = new Padding(3, 2, 3, 2);
             MaximizeBox = false;
             Name = "ReportIssue";
             RightToLeftLayout = true;

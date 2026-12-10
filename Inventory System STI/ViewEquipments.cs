@@ -59,5 +59,10 @@ namespace Inventory_System_STI
         {
             this.Close();
         }
+
+        private void btnDELETE_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
