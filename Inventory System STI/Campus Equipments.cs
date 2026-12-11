@@ -88,8 +88,20 @@ namespace Inventory_System_STI
                     "FROM vw_DamageReports ORDER BY DateReported DESC, ReportID DESC");
                 dataGridView1.DataSource = reports;
             }
-            catch
+            catch (Exception ex)
             {
+                MessageBox.Show(ex.Message, "Could not load dashboard totals", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            try
+            {
+                List<ReportedIssue> reports = ReportedIssueStore.GetReports();
+                dataGridView1.DataSource = reports;
+                lblISSUE.Text = reports.Count.ToString();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Could not load reported equipment", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
