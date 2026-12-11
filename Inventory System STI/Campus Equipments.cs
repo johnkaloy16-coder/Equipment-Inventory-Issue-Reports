@@ -34,17 +34,10 @@ namespace Inventory_System_STI
                 if (counts.Rows.Count > 0)
                 {
                     DataRow r = counts.Rows[0];
-<<<<<<< Updated upstream
-                    lblTE.Text = Convert.ToString(r["TotalEquipment"]);
-                    lblAvail.Text = Convert.ToString(r["AvailableEquipment"]);
-                    lblDam.Text = Convert.ToString(r["DamagedEquipment"]);
-                    lblIE.Text = Convert.ToString(r["IssuedEquipment"]);
-=======
                     lblTE.Text = Convert.ToString(r["TotalEquipment"] == DBNull.Value ? 0 : r["TotalEquipment"]);
                     lblAvail.Text = Convert.ToString(r["AvailableEquipment"] == DBNull.Value ? 0 : r["AvailableEquipment"]);
                     lblDam.Text = Convert.ToString(r["DamagedEquipment"] == DBNull.Value ? 0 : r["DamagedEquipment"]);
                     lblIE.Text = Convert.ToString(r["IssuedEquipment"] == DBNull.Value ? 0 : r["IssuedEquipment"]);
->>>>>>> Stashed changes
                 }
             }
             catch (Exception ex)
@@ -57,28 +50,6 @@ namespace Inventory_System_STI
                 List<ReportedIssue> reports = ReportedIssueStore.GetReports();
                 dataGridView1.DataSource = reports;
                 lblISSUE.Text = reports.Count.ToString();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message, "Could not load reported equipment", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-
-            try
-            {
-                List<ReportedIssue> reports = ReportedIssueStore.GetReports();
-                dataGridView1.Rows.Clear();
-
-                foreach (ReportedIssue report in reports)
-                {
-                    dataGridView1.Rows.Add(
-                        report.EquipmentId,
-                        report.EquipmentName,
-                        report.DateReported.ToString("d"),
-                        report.ReportedBy,
-                        report.Location,
-                        report.IssueType,
-                        report.IssueDescription);
-                }
             }
             catch (Exception ex)
             {
