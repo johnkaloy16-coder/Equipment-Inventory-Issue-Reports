@@ -1,16 +1,9 @@
-﻿namespace Inventory_System_STI
+namespace Inventory_System_STI
 {
     partial class Return_Equipment
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             label1 = new Label();
@@ -36,9 +25,9 @@
             btnRRETURN = new Button();
             btnCancel = new Button();
             panel1 = new Panel();
-            tbEQUIPMENT = new TextBox();
+            cbEQUIPMENT = new ComboBox();
             label5 = new Label();
-            tbNAME = new TextBox();
+            cbNAME = new ComboBox();
             label4 = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
@@ -122,9 +111,9 @@
             // panel1
             // 
             panel1.BackColor = Color.MediumSlateBlue;
-            panel1.Controls.Add(tbEQUIPMENT);
+            panel1.Controls.Add(cbEQUIPMENT);
             panel1.Controls.Add(label5);
-            panel1.Controls.Add(tbNAME);
+            panel1.Controls.Add(cbNAME);
             panel1.Controls.Add(label4);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(label3);
@@ -135,13 +124,14 @@
             panel1.Size = new Size(785, 239);
             panel1.TabIndex = 8;
             // 
-            // tbEQUIPMENT
+            // cbEQUIPMENT
             // 
-            tbEQUIPMENT.Font = new Font("Segoe UI", 12F);
-            tbEQUIPMENT.Location = new Point(371, 75);
-            tbEQUIPMENT.Name = "tbEQUIPMENT";
-            tbEQUIPMENT.Size = new Size(349, 34);
-            tbEQUIPMENT.TabIndex = 9;
+            cbEQUIPMENT.Font = new Font("Segoe UI", 12F);
+            cbEQUIPMENT.FormattingEnabled = true;
+            cbEQUIPMENT.Location = new Point(371, 75);
+            cbEQUIPMENT.Name = "cbEQUIPMENT";
+            cbEQUIPMENT.Size = new Size(349, 36);
+            cbEQUIPMENT.TabIndex = 9;
             // 
             // label5
             // 
@@ -152,15 +142,16 @@
             label5.Name = "label5";
             label5.Size = new Size(117, 28);
             label5.TabIndex = 8;
-            label5.Text = "Equipment ";
+            label5.Text = "Equipment";
             // 
-            // tbNAME
+            // cbNAME
             // 
-            tbNAME.Font = new Font("Segoe UI", 12F);
-            tbNAME.Location = new Point(32, 75);
-            tbNAME.Name = "tbNAME";
-            tbNAME.Size = new Size(306, 34);
-            tbNAME.TabIndex = 7;
+            cbNAME.Font = new Font("Segoe UI", 12F);
+            cbNAME.FormattingEnabled = true;
+            cbNAME.Location = new Point(32, 75);
+            cbNAME.Name = "cbNAME";
+            cbNAME.Size = new Size(306, 36);
+            cbNAME.TabIndex = 7;
             // 
             // label4
             // 
@@ -169,9 +160,9 @@
             label4.ForeColor = Color.White;
             label4.Location = new Point(32, 44);
             label4.Name = "label4";
-            label4.Size = new Size(66, 28);
+            label4.Size = new Size(146, 28);
             label4.TabIndex = 6;
-            label4.Text = "Name";
+            label4.Text = "Borrower Name";
             // 
             // Return_Equipment
             // 
@@ -186,7 +177,7 @@
             MaximizeBox = false;
             Name = "Return_Equipment";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Return_Equipment";
+            Text = "Return Equipment";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ResumeLayout(false);
@@ -202,9 +193,9 @@
         private Button btnRRETURN;
         private Button btnCancel;
         private Panel panel1;
-        private TextBox tbNAME;
+        private ComboBox cbNAME;
         private Label label4;
-        private TextBox tbEQUIPMENT;
+        private ComboBox cbEQUIPMENT;
         private Label label5;
     }
 }

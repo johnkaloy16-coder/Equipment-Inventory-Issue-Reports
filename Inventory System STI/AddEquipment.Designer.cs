@@ -56,8 +56,7 @@
             // 
             EquipID.Font = new Font("Segoe UI", 12F);
             EquipID.Location = new Point(22, 128);
-            EquipID.Multiline = true;
-            EquipID.Name = "EquipID";
+                        EquipID.Name = "EquipID";
             EquipID.Size = new Size(212, 35);
             EquipID.TabIndex = 0;
             // 
@@ -125,7 +124,7 @@
             label6.Name = "label6";
             label6.Size = new Size(140, 28);
             label6.TabIndex = 6;
-            label6.Text = "Data Acquired";
+            label6.Text = "Date Acquired";
             // 
             // label7
             // 
@@ -221,8 +220,7 @@
             // 
             EquipNAME.Font = new Font("Segoe UI", 12F);
             EquipNAME.Location = new Point(281, 128);
-            EquipNAME.Multiline = true;
-            EquipNAME.Name = "EquipNAME";
+                        EquipNAME.Name = "EquipNAME";
             EquipNAME.Size = new Size(212, 35);
             EquipNAME.TabIndex = 8;
             // 
@@ -285,7 +283,7 @@
             MaximizeBox = false;
             Name = "AddEquipment";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "AddEquipment";
+            Text = "Add Equipment";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numericQUANTITY).EndInit();

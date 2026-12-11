@@ -1,16 +1,9 @@
-﻿namespace Inventory_System_STI
+namespace Inventory_System_STI
 {
     partial class ViewEquipments
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,21 +15,17 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             dgvEquipments = new DataGridView();
             EquipmentID = new DataGridViewTextBoxColumn();
             EquipmentName = new DataGridViewTextBoxColumn();
-            Category = new DataGridViewTextBoxColumn();
-            Location = new DataGridViewTextBoxColumn();
+            Category = new DataGridViewComboBoxColumn();
+            Location = new DataGridViewComboBoxColumn();
             Quantity = new DataGridViewTextBoxColumn();
-            Condition = new DataGridViewTextBoxColumn();
+            Condition = new DataGridViewComboBoxColumn();
             DateAcquired = new DataGridViewTextBoxColumn();
-            Status = new DataGridViewTextBoxColumn();
+            Status = new DataGridViewComboBoxColumn();
             btnUPDATE = new Button();
             btnClose = new Button();
             btnDELETE = new Button();
@@ -66,18 +55,22 @@
             // 
             // EquipmentName
             // 
-            EquipmentName.HeaderText = "EquipmentName";
+            EquipmentName.HeaderText = "Equipment Name";
             EquipmentName.MinimumWidth = 6;
             EquipmentName.Name = "EquipmentName";
             // 
             // Category
             // 
+            Category.DisplayStyle = DataGridViewComboBoxDisplayStyle.DropDownButton;
+            Category.FlatStyle = FlatStyle.Flat;
             Category.HeaderText = "Category";
             Category.MinimumWidth = 6;
             Category.Name = "Category";
             // 
             // Location
             // 
+            Location.DisplayStyle = DataGridViewComboBoxDisplayStyle.DropDownButton;
+            Location.FlatStyle = FlatStyle.Flat;
             Location.HeaderText = "Location";
             Location.MinimumWidth = 6;
             Location.Name = "Location";
@@ -90,18 +83,22 @@
             // 
             // Condition
             // 
+            Condition.DisplayStyle = DataGridViewComboBoxDisplayStyle.DropDownButton;
+            Condition.FlatStyle = FlatStyle.Flat;
             Condition.HeaderText = "Condition";
             Condition.MinimumWidth = 6;
             Condition.Name = "Condition";
             // 
             // DateAcquired
             // 
-            DateAcquired.HeaderText = "Data Acquired";
+            DateAcquired.HeaderText = "Date Acquired";
             DateAcquired.MinimumWidth = 6;
             DateAcquired.Name = "DateAcquired";
             // 
             // Status
             // 
+            Status.DisplayStyle = DataGridViewComboBoxDisplayStyle.DropDownButton;
+            Status.FlatStyle = FlatStyle.Flat;
             Status.HeaderText = "Status";
             Status.MinimumWidth = 6;
             Status.Name = "Status";
@@ -171,12 +168,12 @@
         private Button btnClose;
         private DataGridViewTextBoxColumn EquipmentID;
         private DataGridViewTextBoxColumn EquipmentName;
-        private DataGridViewTextBoxColumn Category;
-        private DataGridViewTextBoxColumn Location;
+        private DataGridViewComboBoxColumn Category;
+        private DataGridViewComboBoxColumn Location;
         private DataGridViewTextBoxColumn Quantity;
-        private DataGridViewTextBoxColumn Condition;
+        private DataGridViewComboBoxColumn Condition;
         private DataGridViewTextBoxColumn DateAcquired;
-        private DataGridViewTextBoxColumn Status;
+        private DataGridViewComboBoxColumn Status;
         private Button btnDELETE;
     }
 }
