@@ -41,9 +41,31 @@ namespace Inventory_System_STI
 
             try
             {
+<<<<<<< Updated upstream
                 ReportedIssueStore.Save(report);
                 MessageBox.Show("Issue report submitted successfully.", "Report Issue", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 Close();
+=======
+                ReportedIssueStore.Save(new ReportedIssue
+                {
+                    EquipmentID = equipmentId,
+                    EquipmentName = Convert.ToString(selectedEquipment["EquipmentName"]) ?? string.Empty,
+                    DateReported = dateIR.Value.Date,
+                    ReportedBy = cbReporter.Text.Trim(),
+                    Location = cbLOCIR.Text.Trim(),
+                    IssueType = cbISSUETYPE.SelectedItem.ToString() ?? string.Empty,
+                    IssueDescription = ISSUEDESCRIPT.Text.Trim()
+                });
+
+                MessageBox.Show("Issue report submitted successfully.", "Report Issue", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                ISSUEDESCRIPT.Clear();
+                cbReporter.Text = "";
+                cbISSUETYPE.SelectedIndex = 0;
+                dateIR.Value = DateTime.Today;
+                LoadFormLookups();
+                Database.NotifyDataChanged();
+>>>>>>> Stashed changes
             }
             catch (Exception ex)
             {
