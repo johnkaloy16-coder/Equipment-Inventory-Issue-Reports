@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
+using System;
 using System.Data;
 using System.Drawing;
 using System.Drawing.Drawing2D;
-using System.Text;
 using System.Windows.Forms;
 using Microsoft.Data.SqlClient;
 
@@ -17,14 +14,98 @@ namespace Inventory_System_STI
             InitializeComponent();
             RoundButton(btnAdd);
             RoundButton(btnCANCEL);
-            RoundButton(btnAdd);
-            RoundButton(btnCANCEL);
 
-            cbCATEGORY.Items.AddRange(new object[] { "Electronics", "Tools", "Others" });
+            // Auto-generated integer ID: read-only
+            EquipID.ReadOnly = true;
+            EquipID.TabStop = false;
+            EquipID.BackColor = Color.Gainsboro;
+            EquipID.ForeColor = Color.Black;
+
+            EquipNAME.PlaceholderText = "e.g., Epson Projector EB-X51";
+
+            cbCATEGORY.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbCATEGORY.Items.AddRange(new object[]
+            {
+                "Electronics",
+                "Computers & Peripherals",
+                "Audio-Visual",
+                "Laboratory Equipment",
+                "Tools",
+                "Furniture",
+                "Others"
+            });
+            cbCATEGORY.SelectedIndex = 0;
+
+            numericQUANTITY.Minimum = 1;
+            numericQUANTITY.Maximum = 100000;
+            numericQUANTITY.DecimalPlaces = 0;
+            numericQUANTITY.Value = 1;
+
+            cbCONDITION.DropDownStyle = ComboBoxStyle.DropDownList;
             cbCONDITION.Items.AddRange(new object[] { "Good", "Fair", "Damaged" });
-            cbSATUS.Items.AddRange(new object[] { "Available", "Damaged", "Unavailable" });
             cbCONDITION.SelectedIndex = 0;
+            cbCONDITION.SelectedIndexChanged += cbCONDITION_SelectedIndexChanged;
+
+            cbSATUS.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbSATUS.Items.AddRange(new object[] { "Available", "Damaged", "Unavailable" });
             cbSATUS.SelectedIndex = 0;
+
+            cbLOCATIONAE.DropDownStyle = ComboBoxStyle.DropDownList;
+            dataACQUIRED.Value = DateTime.Today;
+
+            Load += (s, e) => InitializeFormData();
+        }
+
+        private void cbCONDITION_SelectedIndexChanged(object? sender, EventArgs e)
+        {
+            if (cbCONDITION.SelectedItem?.ToString() == "Damaged")
+            {
+                cbSATUS.SelectedItem = "Damaged";
+            }
+            else if (cbSATUS.SelectedItem?.ToString() == "Damaged")
+            {
+                cbSATUS.SelectedItem = "Available";
+            }
+        }
+
+        private void InitializeFormData()
+        {
+            LoadNextEquipmentId();
+            LoadLocations();
+        }
+
+        private void LoadNextEquipmentId()
+        {
+            try
+            {
+                int nextId = Database.ExecuteScalarInt(
+                    "SELECT CASE WHEN EXISTS (SELECT 1 FROM Equipment) " +
+                    "THEN CAST(IDENT_CURRENT('Equipment') AS INT) + 1 " +
+                    "ELSE 1 END");
+                EquipID.Text = nextId.ToString();
+            }
+            catch
+            {
+                EquipID.Text = "1";
+            }
+        }
+
+        private void LoadLocations()
+        {
+            try
+            {
+                DataTable locations = Database.Query(
+                    "SELECT LocationID, LocationName FROM Locations ORDER BY LocationName");
+                cbLOCATIONAE.DataSource = null;
+                cbLOCATIONAE.DisplayMember = "LocationName";
+                cbLOCATIONAE.ValueMember = "LocationID";
+                cbLOCATIONAE.DataSource = locations;
+                cbLOCATIONAE.SelectedIndex = locations.Rows.Count > 0 ? 0 : -1;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Unable to load locations: " + ex.Message, "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void RoundButton(Button btn)
@@ -48,7 +129,9 @@ namespace Inventory_System_STI
                         radius * 2, radius * 2, 90, 90);
 
                     path.CloseFigure();
+                    Region? oldRegion = btn.Region;
                     btn.Region = new Region(path);
+                    oldRegion?.Dispose();
                 }
             }
 
@@ -58,49 +141,71 @@ namespace Inventory_System_STI
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(EquipID.Text) ||
-                string.IsNullOrWhiteSpace(EquipNAME.Text) ||
-                string.IsNullOrWhiteSpace(cbCATEGORY.Text) ||
-                string.IsNullOrWhiteSpace(cbCONDITION.Text) ||
-                string.IsNullOrWhiteSpace(cbSATUS.Text))
+            if (string.IsNullOrWhiteSpace(EquipNAME.Text))
             {
-                MessageBox.Show("Please fill in all fields.", "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter the Equipment Name.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                EquipNAME.Focus();
                 return;
             }
 
-            if (numericQUANTITY.Value < 1)
+            if (cbCATEGORY.SelectedItem == null)
             {
-                MessageBox.Show("Quantity must be at least 1.", "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please select a valid Category.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                cbCATEGORY.Focus();
+                return;
+            }
+
+            if (cbLOCATIONAE.SelectedValue == null || !int.TryParse(cbLOCATIONAE.SelectedValue.ToString(), out int locationId))
+            {
+                MessageBox.Show("Please select a valid Location.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                cbLOCATIONAE.Focus();
+                return;
+            }
+
+            if (numericQUANTITY.Value < 1 || numericQUANTITY.Value != Math.Floor(numericQUANTITY.Value))
+            {
+                MessageBox.Show("Quantity must be a whole number of at least 1.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                numericQUANTITY.Focus();
+                return;
+            }
+
+            if (cbCONDITION.SelectedItem == null || cbSATUS.SelectedItem == null)
+            {
+                MessageBox.Show("Please select both Condition and Status.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (dataACQUIRED.Value.Date > DateTime.Today)
+            {
+                MessageBox.Show("Date Acquired cannot be in the future.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                dataACQUIRED.Focus();
                 return;
             }
 
             try
             {
-                Database.Procedure("sp_AddEquipment",
-                    new SqlParameter("@EquipmentID", EquipID.Text.Trim()),
+                int newId = Database.ProcedureScalarInt("sp_AddEquipment",
                     new SqlParameter("@EquipmentName", EquipNAME.Text.Trim()),
-                    new SqlParameter("@Category", cbCATEGORY.Text.Trim()),
-                    new SqlParameter("@Location", DBNull.Value),
+                    new SqlParameter("@Category", cbCATEGORY.SelectedItem.ToString()),
+                    new SqlParameter("@LocationID", locationId),
                     new SqlParameter("@Quantity", (int)numericQUANTITY.Value),
-                    new SqlParameter("@Condition", cbCONDITION.Text.Trim()),
+                    new SqlParameter("@Condition", cbCONDITION.SelectedItem.ToString()),
                     new SqlParameter("@DateAcquired", dataACQUIRED.Value.Date),
-                    new SqlParameter("@Status", cbSATUS.Text.Trim()));
+                    new SqlParameter("@Status", cbSATUS.SelectedItem.ToString()));
 
-                MessageBox.Show("Equipment added successfully.", "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show($"Equipment added successfully with Equipment ID: {newId}.", "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                EquipID.Clear();
                 EquipNAME.Clear();
-                cbCATEGORY.SelectedIndex = -1;
-                cbCATEGORY.Text = "";
-                numericQUANTITY.Value = numericQUANTITY.Minimum;
+                cbCATEGORY.SelectedIndex = 0;
+                if (cbLOCATIONAE.Items.Count > 0) cbLOCATIONAE.SelectedIndex = 0;
+                numericQUANTITY.Value = 1;
                 cbCONDITION.SelectedIndex = 0;
                 cbSATUS.SelectedIndex = 0;
                 dataACQUIRED.Value = DateTime.Today;
-                EquipID.Focus();
-            }
-            catch (SqlException ex) when (ex.Number == 2627 || ex.Number == 2601)
-            {
-                MessageBox.Show("Equipment ID already exists.", "Add Equipment", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                LoadNextEquipmentId();
+                EquipNAME.Focus();
+
+                Database.NotifyDataChanged();
             }
             catch (Exception ex)
             {
@@ -115,7 +220,6 @@ namespace Inventory_System_STI
 
         private void btnVE_Click(object sender, EventArgs e)
         {
-
         }
     }
 }

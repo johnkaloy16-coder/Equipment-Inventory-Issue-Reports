@@ -1,16 +1,9 @@
-﻿namespace Inventory_System_STI
+namespace Inventory_System_STI
 {
     partial class ReportIssue
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             panel1 = new Panel();
@@ -33,10 +22,10 @@
             cbLOCIR = new ComboBox();
             label8 = new Label();
             label7 = new Label();
-            NameofReporter = new TextBox();
+            cbReporter = new ComboBox();
             cbISSUETYPE = new ComboBox();
             dateIR = new DateTimePicker();
-            tbENIR = new TextBox();
+            cbENIR = new ComboBox();
             tbEIDIR = new TextBox();
             label6 = new Label();
             label5 = new Label();
@@ -56,10 +45,10 @@
             panel1.Controls.Add(cbLOCIR);
             panel1.Controls.Add(label8);
             panel1.Controls.Add(label7);
-            panel1.Controls.Add(NameofReporter);
+            panel1.Controls.Add(cbReporter);
             panel1.Controls.Add(cbISSUETYPE);
             panel1.Controls.Add(dateIR);
-            panel1.Controls.Add(tbENIR);
+            panel1.Controls.Add(cbENIR);
             panel1.Controls.Add(tbEIDIR);
             panel1.Controls.Add(label6);
             panel1.Controls.Add(label5);
@@ -74,6 +63,7 @@
             // 
             // ISSUEDESCRIPT
             // 
+            ISSUEDESCRIPT.Font = new Font("Segoe UI", 11F);
             ISSUEDESCRIPT.Location = new Point(14, 254);
             ISSUEDESCRIPT.Name = "ISSUEDESCRIPT";
             ISSUEDESCRIPT.Size = new Size(1021, 131);
@@ -111,13 +101,14 @@
             label7.TabIndex = 11;
             label7.Text = "Location";
             // 
-            // NameofReporter
+            // cbReporter
             // 
-            NameofReporter.Font = new Font("Segoe UI", 12F);
-            NameofReporter.Location = new Point(14, 173);
-            NameofReporter.Name = "NameofReporter";
-            NameofReporter.Size = new Size(274, 34);
-            NameofReporter.TabIndex = 10;
+            cbReporter.Font = new Font("Segoe UI", 12F);
+            cbReporter.FormattingEnabled = true;
+            cbReporter.Location = new Point(14, 173);
+            cbReporter.Name = "cbReporter";
+            cbReporter.Size = new Size(274, 36);
+            cbReporter.TabIndex = 10;
             // 
             // cbISSUETYPE
             // 
@@ -136,21 +127,24 @@
             dateIR.Size = new Size(358, 34);
             dateIR.TabIndex = 8;
             // 
-            // tbENIR
+            // cbENIR
             // 
-            tbENIR.Font = new Font("Segoe UI", 12F);
-            tbENIR.Location = new Point(338, 84);
-            tbENIR.Name = "tbENIR";
-            tbENIR.Size = new Size(277, 34);
-            tbENIR.TabIndex = 7;
+            cbENIR.Font = new Font("Segoe UI", 12F);
+            cbENIR.FormattingEnabled = true;
+            cbENIR.Location = new Point(338, 84);
+            cbENIR.Name = "cbENIR";
+            cbENIR.Size = new Size(277, 36);
+            cbENIR.TabIndex = 7;
             // 
             // tbEIDIR
             // 
             tbEIDIR.Font = new Font("Segoe UI", 12F);
             tbEIDIR.Location = new Point(14, 89);
             tbEIDIR.Name = "tbEIDIR";
+            tbEIDIR.ReadOnly = true;
             tbEIDIR.Size = new Size(274, 34);
             tbEIDIR.TabIndex = 6;
+            tbEIDIR.TabStop = false;
             // 
             // label6
             // 
@@ -256,9 +250,8 @@
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             Name = "ReportIssue";
-            RightToLeftLayout = true;
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "ReportIssue";
+            Text = "Report Issue";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ResumeLayout(false);
@@ -276,10 +269,10 @@
         private ComboBox cbLOCIR;
         private Label label8;
         private Label label7;
-        private TextBox NameofReporter;
+        private ComboBox cbReporter;
         private ComboBox cbISSUETYPE;
         private DateTimePicker dateIR;
-        private TextBox tbENIR;
+        private ComboBox cbENIR;
         private TextBox tbEIDIR;
         private RichTextBox ISSUEDESCRIPT;
         private Button btnSUBMIT;

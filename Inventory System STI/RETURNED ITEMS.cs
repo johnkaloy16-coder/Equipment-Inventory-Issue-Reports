@@ -1,9 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
+using System;
 using System.Data;
-using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Inventory_System_STI
@@ -16,14 +12,34 @@ namespace Inventory_System_STI
 
             RETURNEDEQUIPDATA.AutoGenerateColumns = false;
             RETURNEDEQUIPDATA.AllowUserToAddRows = false;
+            RETURNEDEQUIPDATA.AllowUserToDeleteRows = false;
             RETURNEDEQUIPDATA.ReadOnly = true;
+            RETURNEDEQUIPDATA.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+
             NAME.DataPropertyName = "Name";
             EQUIPMENT.DataPropertyName = "Equipment";
             CONDITION.DataPropertyName = "Condition";
             DATERETURNED.DataPropertyName = "ReturnedDate";
             DATERETURNED.DefaultCellStyle.Format = "yyyy-MM-dd";
 
+            Database.DataChanged += OnDatabaseDataChanged;
+            Activated += (s, e) => LoadReturned();
             Load += (s, e) => LoadReturned();
+            FormClosed += (s, e) => Database.DataChanged -= OnDatabaseDataChanged;
+        }
+
+        private void OnDatabaseDataChanged()
+        {
+            if (IsDisposed)
+                return;
+
+            if (InvokeRequired)
+            {
+                BeginInvoke(new Action(LoadReturned));
+                return;
+            }
+
+            LoadReturned();
         }
 
         private void LoadReturned()
