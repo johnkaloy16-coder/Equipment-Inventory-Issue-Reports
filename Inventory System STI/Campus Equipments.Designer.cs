@@ -86,6 +86,16 @@
             lblIE = new Label();
             label13 = new Label();
             pictureBox8 = new PictureBox();
+            panel15 = new Panel();
+            dataGridView1 = new DataGridView();
+            aa = new Label();
+            EQUIPMENTID = new DataGridViewTextBoxColumn();
+            EQUIPMENTNAME = new DataGridViewTextBoxColumn();
+            DATEREPORTED = new DataGridViewTextBoxColumn();
+            REPORTEDBY = new DataGridViewTextBoxColumn();
+            LOCATION = new DataGridViewTextBoxColumn();
+            ISSUETYPE = new DataGridViewTextBoxColumn();
+            ISSUEDISCRIPTION = new DataGridViewTextBoxColumn();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -109,6 +119,8 @@
             panel8.SuspendLayout();
             panel9.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
+            panel15.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // label2
@@ -348,7 +360,7 @@
             btnRI.FlatStyle = FlatStyle.Popup;
             btnRI.Font = new Font("Impact", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnRI.ForeColor = Color.White;
-            btnRI.Location = new Point(69, 131);
+            btnRI.Location = new Point(63, 131);
             btnRI.Name = "btnRI";
             btnRI.Size = new Size(131, 38);
             btnRI.TabIndex = 7;
@@ -778,6 +790,82 @@
             pictureBox8.TabIndex = 0;
             pictureBox8.TabStop = false;
             // 
+            // panel15
+            // 
+            panel15.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            panel15.BackColor = Color.MediumSlateBlue;
+            panel15.Controls.Add(dataGridView1);
+            panel15.Controls.Add(aa);
+            panel15.Location = new Point(367, 582);
+            panel15.Name = "panel15";
+            panel15.Size = new Size(1556, 408);
+            panel15.TabIndex = 14;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView1.BackgroundColor = Color.Thistle;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { EQUIPMENTID, EQUIPMENTNAME, DATEREPORTED, REPORTEDBY, LOCATION, ISSUETYPE, ISSUEDISCRIPTION });
+            dataGridView1.Location = new Point(15, 52);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 51;
+            dataGridView1.Size = new Size(1530, 338);
+            dataGridView1.TabIndex = 1;
+            // 
+            // aa
+            // 
+            aa.AutoSize = true;
+            aa.Font = new Font("Impact", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            aa.ForeColor = Color.White;
+            aa.Location = new Point(20, 14);
+            aa.Name = "aa";
+            aa.Size = new Size(264, 35);
+            aa.TabIndex = 0;
+            aa.Text = "Reported Equipments";
+            // 
+            // EQUIPMENTID
+            // 
+            EQUIPMENTID.HeaderText = "Equipment ID";
+            EQUIPMENTID.MinimumWidth = 6;
+            EQUIPMENTID.Name = "EQUIPMENTID";
+            // 
+            // EQUIPMENTNAME
+            // 
+            EQUIPMENTNAME.HeaderText = "Equipment Name";
+            EQUIPMENTNAME.MinimumWidth = 6;
+            EQUIPMENTNAME.Name = "EQUIPMENTNAME";
+            // 
+            // DATEREPORTED
+            // 
+            DATEREPORTED.HeaderText = "Date Reported";
+            DATEREPORTED.MinimumWidth = 6;
+            DATEREPORTED.Name = "DATEREPORTED";
+            // 
+            // REPORTEDBY
+            // 
+            REPORTEDBY.HeaderText = "Reported by";
+            REPORTEDBY.MinimumWidth = 6;
+            REPORTEDBY.Name = "REPORTEDBY";
+            // 
+            // LOCATION
+            // 
+            LOCATION.HeaderText = "Location";
+            LOCATION.MinimumWidth = 6;
+            LOCATION.Name = "LOCATION";
+            // 
+            // ISSUETYPE
+            // 
+            ISSUETYPE.HeaderText = "Issue Type";
+            ISSUETYPE.MinimumWidth = 6;
+            ISSUETYPE.Name = "ISSUETYPE";
+            // 
+            // ISSUEDISCRIPTION
+            // 
+            ISSUEDISCRIPTION.HeaderText = "Issue Description";
+            ISSUEDISCRIPTION.MinimumWidth = 6;
+            ISSUEDISCRIPTION.Name = "ISSUEDISCRIPTION";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -785,6 +873,7 @@
             BackColor = Color.SteelBlue;
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1924, 1055);
+            Controls.Add(panel15);
             Controls.Add(panel3);
             Controls.Add(panel9);
             Controls.Add(panel1);
@@ -832,6 +921,9 @@
             panel9.ResumeLayout(false);
             panel9.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
+            panel15.ResumeLayout(false);
+            panel15.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }
 
@@ -893,5 +985,15 @@
         private Panel panel13;
         private Panel panel14;
         private Button btnLOGOUT;
+        private Panel panel15;
+        private DataGridView dataGridView1;
+        private Label aa;
+        private DataGridViewTextBoxColumn EQUIPMENTID;
+        private DataGridViewTextBoxColumn EQUIPMENTNAME;
+        private DataGridViewTextBoxColumn DATEREPORTED;
+        private DataGridViewTextBoxColumn REPORTEDBY;
+        private DataGridViewTextBoxColumn LOCATION;
+        private DataGridViewTextBoxColumn ISSUETYPE;
+        private DataGridViewTextBoxColumn ISSUEDISCRIPTION;
     }
 }

@@ -46,6 +46,8 @@
             EquipNAME = new TextBox();
             btnAdd = new Button();
             btnCANCEL = new Button();
+            label9 = new Label();
+            cbLOCATIONAE = new ComboBox();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numericQUANTITY).BeginInit();
             SuspendLayout();
@@ -108,7 +110,7 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.White;
-            label5.Location = new Point(22, 188);
+            label5.Location = new Point(22, 178);
             label5.Name = "label5";
             label5.Size = new Size(101, 28);
             label5.TabIndex = 5;
@@ -119,7 +121,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.White;
-            label6.Location = new Point(538, 188);
+            label6.Location = new Point(22, 258);
             label6.Name = "label6";
             label6.Size = new Size(140, 28);
             label6.TabIndex = 6;
@@ -130,7 +132,7 @@
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.White;
-            label7.Location = new Point(281, 188);
+            label7.Location = new Point(281, 178);
             label7.Name = "label7";
             label7.Size = new Size(67, 28);
             label7.TabIndex = 7;
@@ -139,6 +141,8 @@
             // panel1
             // 
             panel1.BackColor = Color.MediumSlateBlue;
+            panel1.Controls.Add(cbLOCATIONAE);
+            panel1.Controls.Add(label9);
             panel1.Controls.Add(label8);
             panel1.Controls.Add(dataACQUIRED);
             panel1.Controls.Add(cbSATUS);
@@ -156,7 +160,7 @@
             panel1.Controls.Add(label6);
             panel1.Location = new Point(20, 28);
             panel1.Name = "panel1";
-            panel1.Size = new Size(945, 301);
+            panel1.Size = new Size(945, 341);
             panel1.TabIndex = 8;
             // 
             // label8
@@ -173,7 +177,7 @@
             // dataACQUIRED
             // 
             dataACQUIRED.Font = new Font("Segoe UI", 12F);
-            dataACQUIRED.Location = new Point(538, 221);
+            dataACQUIRED.Location = new Point(22, 289);
             dataACQUIRED.Name = "dataACQUIRED";
             dataACQUIRED.Size = new Size(339, 34);
             dataACQUIRED.TabIndex = 13;
@@ -182,7 +186,7 @@
             // 
             cbSATUS.Font = new Font("Segoe UI", 12F);
             cbSATUS.FormattingEnabled = true;
-            cbSATUS.Location = new Point(281, 219);
+            cbSATUS.Location = new Point(281, 209);
             cbSATUS.Name = "cbSATUS";
             cbSATUS.Size = new Size(212, 36);
             cbSATUS.TabIndex = 12;
@@ -191,7 +195,7 @@
             // 
             cbCONDITION.Font = new Font("Segoe UI", 12F);
             cbCONDITION.FormattingEnabled = true;
-            cbCONDITION.Location = new Point(22, 219);
+            cbCONDITION.Location = new Point(22, 209);
             cbCONDITION.Name = "cbCONDITION";
             cbCONDITION.Size = new Size(212, 36);
             cbCONDITION.TabIndex = 11;
@@ -227,7 +231,7 @@
             btnAdd.BackColor = Color.DodgerBlue;
             btnAdd.FlatStyle = FlatStyle.Popup;
             btnAdd.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAdd.Location = new Point(592, 350);
+            btnAdd.Location = new Point(592, 384);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(172, 36);
             btnAdd.TabIndex = 9;
@@ -240,7 +244,7 @@
             btnCANCEL.BackColor = Color.IndianRed;
             btnCANCEL.FlatStyle = FlatStyle.Popup;
             btnCANCEL.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnCANCEL.Location = new Point(787, 350);
+            btnCANCEL.Location = new Point(787, 384);
             btnCANCEL.Name = "btnCANCEL";
             btnCANCEL.Size = new Size(178, 36);
             btnCANCEL.TabIndex = 10;
@@ -248,12 +252,32 @@
             btnCANCEL.UseVisualStyleBackColor = false;
             btnCANCEL.Click += btnCANCEL_Click;
             // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.White;
+            label9.Location = new Point(538, 178);
+            label9.Name = "label9";
+            label9.Size = new Size(89, 28);
+            label9.TabIndex = 15;
+            label9.Text = "Location";
+            // 
+            // cbLOCATIONAE
+            // 
+            cbLOCATIONAE.Font = new Font("Segoe UI", 12F);
+            cbLOCATIONAE.FormattingEnabled = true;
+            cbLOCATIONAE.Location = new Point(538, 209);
+            cbLOCATIONAE.Name = "cbLOCATIONAE";
+            cbLOCATIONAE.Size = new Size(339, 36);
+            cbLOCATIONAE.TabIndex = 16;
+            // 
             // AddEquipment
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.DarkSlateBlue;
-            ClientSize = new Size(994, 408);
+            ClientSize = new Size(994, 432);
             Controls.Add(btnCANCEL);
             Controls.Add(btnAdd);
             Controls.Add(panel1);
@@ -288,5 +312,7 @@
         private DateTimePicker dataACQUIRED;
         private Button btnAdd;
         private Button btnCANCEL;
+        private ComboBox cbLOCATIONAE;
+        private Label label9;
     }
 }
