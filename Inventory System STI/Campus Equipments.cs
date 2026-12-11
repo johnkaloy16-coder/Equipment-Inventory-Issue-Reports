@@ -1,3 +1,4 @@
+﻿using System.Data;
 using System.Drawing.Drawing2D;
 namespace Inventory_System_STI
 
@@ -21,7 +22,27 @@ namespace Inventory_System_STI
             RoundButton(btnAE);
             RoundButton(btnVE);
             RoundButton(btnRI);
-            //
+
+            Activated += (s, e) => LoadDashboard();
+        }
+
+        private void LoadDashboard()
+        {
+            try
+            {
+                DataTable counts = Database.Query("SELECT * FROM vw_DashboardCounts");
+                if (counts.Rows.Count > 0)
+                {
+                    DataRow r = counts.Rows[0];
+                    lblTE.Text = Convert.ToString(r["TotalEquipment"]);
+                    lblAvail.Text = Convert.ToString(r["AvailableEquipment"]);
+                    lblDam.Text = Convert.ToString(r["DamagedEquipment"]);
+                    lblIE.Text = Convert.ToString(r["IssuedEquipment"]);
+                }
+            }
+            catch
+            {
+            }
         }
         private void RoundButton(Button btn)
         {
