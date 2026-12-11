@@ -43,6 +43,28 @@ namespace Inventory_System_STI
             catch
             {
             }
+
+            try
+            {
+                List<ReportedIssue> reports = ReportedIssueStore.GetReports();
+                dataGridView1.Rows.Clear();
+
+                foreach (ReportedIssue report in reports)
+                {
+                    dataGridView1.Rows.Add(
+                        report.EquipmentId,
+                        report.EquipmentName,
+                        report.DateReported.ToString("d"),
+                        report.ReportedBy,
+                        report.Location,
+                        report.IssueType,
+                        report.IssueDescription);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Could not load reported equipment", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
         private void RoundButton(Button btn)
         {
