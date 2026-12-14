@@ -2,7 +2,6 @@ using System;
 using System.Data;
 using System.Drawing;
 using System.Windows.Forms;
-using Microsoft.Data.SqlClient;
 
 namespace Inventory_System_STI
 {
@@ -153,7 +152,7 @@ namespace Inventory_System_STI
                 return;
             }
 
-            if (cbLOCIR.SelectedValue == null || !int.TryParse(cbLOCIR.SelectedValue.ToString(), out int locationId))
+            if (cbLOCIR.SelectedValue == null || !int.TryParse(cbLOCIR.SelectedValue.ToString(), out _))
             {
                 MessageBox.Show("Please select a valid Location.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 cbLOCIR.Focus();
@@ -176,15 +175,18 @@ namespace Inventory_System_STI
 
             try
             {
-                int reportId = Database.ProcedureScalarInt("sp_AddDamageReport",
-                    new SqlParameter("@EquipmentID", equipmentId),
-                    new SqlParameter("@LocationID", locationId),
-                    new SqlParameter("@ReportedBy", cbReporter.Text.Trim()),
-                    new SqlParameter("@DateReported", dateIR.Value.Date),
-                    new SqlParameter("@IssueType", cbISSUETYPE.SelectedItem.ToString()),
-                    new SqlParameter("@IssueDescription", ISSUEDESCRIPT.Text.Trim()));
+                ReportedIssueStore.Save(new ReportedIssue
+                {
+                    EquipmentId = equipmentId.ToString(),
+                    EquipmentName = Convert.ToString(selectedEquipment["EquipmentName"]) ?? string.Empty,
+                    DateReported = dateIR.Value.Date,
+                    ReportedBy = cbReporter.Text.Trim(),
+                    Location = cbLOCIR.Text.Trim(),
+                    IssueType = cbISSUETYPE.SelectedItem.ToString() ?? string.Empty,
+                    IssueDescription = ISSUEDESCRIPT.Text.Trim()
+                });
 
-                MessageBox.Show($"Issue report submitted successfully (Damage Report ID: {reportId}).", "Report Issue", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Issue report submitted successfully.", "Report Issue", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 ISSUEDESCRIPT.Clear();
                 cbReporter.Text = "";

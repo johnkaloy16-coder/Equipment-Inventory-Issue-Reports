@@ -14,6 +14,10 @@ namespace Inventory_System_STI
         public Form1()
         {
             InitializeComponent();
+            foreach (Label counter in new[] { lblTE, lblAvail, lblDam, lblIE, lblISSUE })
+                counter.Font = new Font("Impact", 15F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Resize += (s, e) => LayoutDashboard();
+            LayoutDashboard();
 
             RoundPanel(panel1);
             RoundPanel(panel2);
@@ -33,6 +37,103 @@ namespace Inventory_System_STI
             Activated += (s, e) => LoadDashboard();
             Load += (s, e) => LoadDashboard();
             FormClosed += (s, e) => Database.DataChanged -= OnDatabaseDataChanged;
+        }
+
+        private void LayoutDashboard()
+        {
+            if (ClientSize.Width <= 0 || ClientSize.Height <= 0)
+                return;
+
+            int sidebarWidth = Math.Max(200, Math.Min(280, (int)(ClientSize.Width * 0.16)));
+            int contentLeft = sidebarWidth + 16;
+            int contentWidth = Math.Max(0, ClientSize.Width - contentLeft - 16);
+
+            panel6.SetBounds(0, 0, sidebarWidth, ClientSize.Height);
+            label11.AutoSize = false;
+            label11.TextAlign = ContentAlignment.MiddleCenter;
+            label11.Font = new Font("Verdana", 16F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.SetBounds(8, 24, sidebarWidth - 16, 34);
+            label12.Location = new Point(Math.Max(8, (sidebarWidth - label12.Width) / 2), 70);
+            panel7.SetBounds(16, 94, sidebarWidth - 32, 7);
+
+            Button[] navigationButtons = { btnDO, btnER, btnAE2, btnIE, btnRE, btnRI2, btnIR };
+            int navigationTop = 118;
+            int navigationHeight = 38;
+            int navigationGap = 6;
+            for (int i = 0; i < navigationButtons.Length; i++)
+                navigationButtons[i].SetBounds(20, navigationTop + i * (navigationHeight + navigationGap), sidebarWidth - 40, navigationHeight);
+
+            panel8.SetBounds(contentLeft, 0, contentWidth, 54);
+            label2.AutoSize = false;
+            label2.Font = new Font("Impact", 22F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.TextAlign = ContentAlignment.MiddleLeft;
+            label2.SetBounds(14, 0, Math.Max(0, contentWidth - btnLOGOUT.Width - 44), 33);
+            label3.AutoSize = false;
+            label3.TextAlign = ContentAlignment.MiddleLeft;
+            label3.SetBounds(14, 32, Math.Max(0, contentWidth - 28), 18);
+            btnLOGOUT.Location = new Point(Math.Max(14, contentWidth - btnLOGOUT.Width - 14), 7);
+
+            int metricTop = 60;
+            int metricHeight = 76;
+            int metricGap = 8;
+            int metricWidth = Math.Max(0, (contentWidth - metricGap * 4) / 5);
+            SetMetricCard(panel1, pictureBox1, label4, lblTE, contentLeft, metricTop, metricWidth, metricHeight);
+            SetMetricCard(panel2, pictureBox2, label5, lblAvail, contentLeft + (metricWidth + metricGap), metricTop, metricWidth, metricHeight);
+            SetMetricCard(panel4, pictureBox3, label6, lblDam, contentLeft + (metricWidth + metricGap) * 2, metricTop, metricWidth, metricHeight);
+            SetMetricCard(panel9, pictureBox8, label13, lblIE, contentLeft + (metricWidth + metricGap) * 3, metricTop, metricWidth, metricHeight);
+            SetMetricCard(panel3, pictureBox4, label7, lblISSUE, contentLeft + (metricWidth + metricGap) * 4, metricTop, metricWidth, metricHeight);
+
+            int quickTop = 140;
+            int quickHeight = 148;
+            panel5.SetBounds(contentLeft, quickTop, contentWidth, quickHeight);
+            label1.AutoSize = false;
+            label1.Font = new Font("Impact", 16F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.TextAlign = ContentAlignment.MiddleLeft;
+            label1.SetBounds(12, 0, Math.Max(0, contentWidth - 24), 28);
+
+            Panel[] quickCards = { panel10, panel11, panel12, panel13, panel14 };
+            PictureBox[] quickIcons = { pictureBox5, pictureBox6, pictureBox10, pictureBox9, pictureBox7 };
+            Button[] quickButtons = { btnAE, btnVE, btnIE2, btnReturnItems, btnRI };
+            Label[] quickLabels = { label8, label9, label15, label16, label10 };
+            int quickGap = 10;
+            int quickMargin = 12;
+            int quickCardWidth = Math.Max(0, (contentWidth - quickMargin * 2 - quickGap * 4) / 5);
+            int quickCardHeight = quickHeight - 38;
+            for (int i = 0; i < quickCards.Length; i++)
+            {
+                int cardX = quickMargin + i * (quickCardWidth + quickGap);
+                quickCards[i].SetBounds(cardX, 32, quickCardWidth, quickCardHeight);
+
+                int iconSize = Math.Min(64, Math.Max(40, Math.Min(quickCardWidth - 32, quickCardHeight - 76)));
+                quickIcons[i].SizeMode = PictureBoxSizeMode.Zoom;
+                quickIcons[i].SetBounds((quickCardWidth - iconSize) / 2, 6, iconSize, iconSize);
+
+                int buttonWidth = Math.Min(170, Math.Max(80, quickCardWidth - 12));
+                quickButtons[i].SetBounds((quickCardWidth - buttonWidth) / 2, iconSize + 9, buttonWidth, 30);
+
+                quickLabels[i].AutoSize = false;
+                quickLabels[i].TextAlign = ContentAlignment.MiddleCenter;
+                quickLabels[i].SetBounds(4, iconSize + 41, Math.Max(0, quickCardWidth - 8), 30);
+            }
+
+            int reportsTop = quickTop + quickHeight + 12;
+            int reportsHeight = Math.Max(120, ClientSize.Height - reportsTop - 16);
+            panel15.SetBounds(contentLeft, reportsTop, contentWidth, reportsHeight);
+            aa.Location = new Point(12, 5);
+            dataGridView1.SetBounds(10, 38, Math.Max(0, contentWidth - 20), Math.Max(0, reportsHeight - 48));
+        }
+
+        private static void SetMetricCard(Panel card, PictureBox icon, Label title, Label value, int x, int y, int width, int height)
+        {
+            card.SetBounds(x, y, width, height);
+            icon.SizeMode = PictureBoxSizeMode.Zoom;
+            icon.SetBounds(Math.Max(0, (width - 22) / 2), 3, 22, 22);
+            title.AutoSize = false;
+            title.TextAlign = ContentAlignment.MiddleCenter;
+            title.SetBounds(2, 26, Math.Max(0, width - 4), 18);
+            value.AutoSize = false;
+            value.TextAlign = ContentAlignment.MiddleCenter;
+            value.SetBounds(0, 45, width, 26);
         }
 
         private void OnDatabaseDataChanged()
@@ -58,7 +159,7 @@ namespace Inventory_System_STI
             dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView1.MultiSelect = false;
 
-            EQUIPMENTID.DataPropertyName = "EquipmentID";
+            EQUIPMENTID.DataPropertyName = "EquipmentId";
             EQUIPMENTNAME.DataPropertyName = "EquipmentName";
             DATEREPORTED.DataPropertyName = "DateReported";
             REPORTEDBY.DataPropertyName = "ReportedBy";
@@ -83,12 +184,8 @@ namespace Inventory_System_STI
                     lblISSUE.Text = Convert.ToString(r["IssueReports"] == DBNull.Value ? 0 : r["IssueReports"]);
                 }
 
-                DataTable reports = Database.Query(
-                    "SELECT ReportID, EquipmentID, EquipmentName, DateReported, ReportedBy, Location, IssueType, IssueDescription " +
-                    "FROM vw_DamageReports ORDER BY DateReported DESC, ReportID DESC");
-                dataGridView1.DataSource = reports;
-            }
-            catch (Exception ex)
+                }
+                catch (Exception ex)
             {
                 MessageBox.Show(ex.Message, "Could not load dashboard totals", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
